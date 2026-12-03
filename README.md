@@ -1,6 +1,6 @@
 # LokalUA — інструментарій локалізації RPG Maker (EN → UA)
 
-Набір Python-скриптів для перекладу RPG Maker гри з англійської на українську мову з використанням Translation Memory (TM).
+Набір Python-скриптів для перекладу RPG Maker гри DRAPLINE з англійської на українську мову з використанням Translation Memory (TM).
 
 ## Структура проєкту
 
