@@ -5,7 +5,7 @@ import requests
 
 
 def google_quality_translator(limit=200, delay=1.5):
-    db_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "translation_db.json")
+    db_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../translation_db.json")
 
     if not os.path.exists(db_path):
         print("[-] Файл translation_db.json не знайдено.")

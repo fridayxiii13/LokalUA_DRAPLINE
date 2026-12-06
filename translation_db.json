@@ -1380,47 +1380,47 @@
     "comment": ""
   },
   "was defeated by Calamity Dragon Cham.": {
-    "translation": "зазнала поразки від Дракона Катаклізму Чам.",
+    "translation": "зазнала поразки від Дракона Лиха Чам.",
     "status": "approved",
     "comment": ""
   },
   "was defeated by Calamity Dragon Thunder.": {
-    "translation": "зазнала поразки від Дракона Катаклізму Грім.",
+    "translation": "зазнала поразки від Дракона Лиха Грім.",
     "status": "approved",
     "comment": ""
   },
   "was defeated by Calamity Dragon Melty.": {
-    "translation": "зазнала поразки від Дракона Катаклізму Мелті.",
+    "translation": "зазнала поразки від Дракона Лиха Мелті.",
     "status": "approved",
     "comment": ""
   },
   "was defeated by Calamity Dragon Noir.": {
-    "translation": "зазнала поразки від Дракона Катаклізму Нуар.",
+    "translation": "зазнала поразки від Дракона Лиха Нуар.",
     "status": "approved",
     "comment": ""
   },
   "was defeated by Calamity Dragon Labryn.": {
-    "translation": "зазнала поразки від Дракона Катаклізму Лабрин.",
+    "translation": "зазнала поразки від Дракона Лиха Лабрин.",
     "status": "approved",
     "comment": ""
   },
   "was defeated by Calamity Dragon Fracta.": {
-    "translation": "зазнала поразки від Дракона Катаклізму Фракти.",
+    "translation": "зазнала поразки від Дракона Лиха Фракти.",
     "status": "approved",
     "comment": ""
   },
   "was defeated by Calamity Dragon Gemina.": {
-    "translation": "зазнала поразки від Дракона Катаклізму Джеміни.",
+    "translation": "зазнала поразки від Дракона Лиха Джеміни.",
     "status": "approved",
     "comment": ""
   },
   "was defeated by Calamity Dragon Moon.": {
-    "translation": "зазнала поразки від Дракона Катаклізму Мун.",
+    "translation": "зазнала поразки від Дракона Лиха Мун.",
     "status": "approved",
     "comment": ""
   },
   "was defeated by Calamity Dragon Dorothy.": {
-    "translation": "зазнала поразки від Дракона Катаклізму Дороті.",
+    "translation": "зазнала поразки від Дракона Лиха Дороті.",
     "status": "approved",
     "comment": ""
   },
@@ -1435,12 +1435,12 @@
     "comment": ""
   },
   "was sealed by Morgentiana.": {
-    "translation": "була запечатана Моргентіаною.",
+    "translation": "була запечатана Морґентіаною.",
     "status": "approved",
     "comment": ""
   },
   "proved too powerful for Morgentiana.": {
-    "translation": "виявилась надто могутньою для Моргентіани.",
+    "translation": "виявилась надто могутньою для Морґентіани.",
     "status": "approved",
     "comment": ""
   },
@@ -1465,12 +1465,12 @@
     "comment": ""
   },
   "was defeated by Calamity Dragon Kurya.": {
-    "translation": "зазнала поразки від Дракона Катаклізму Курії.",
+    "translation": "зазнала поразки від Дракона Лиха Курії.",
     "status": "approved",
     "comment": ""
   },
   "was defeated by Star's Blessing.": {
-    "translation": "була переможена «Благословенням зірки».",
+    "translation": "була переможена Благословенням Зорі.",
     "status": "approved",
     "comment": ""
   },
@@ -2235,7 +2235,7 @@
     "comment": ""
   },
   "\\c[1]Join \\v[383] \n\n \\c[0]\"Divine Dragon, care to train with me?\"": {
-    "translation": "\\c[1]Приєднатися до \\v[383]\n\n\\c[0]«Божественний драконе, не бажаєш\n\\c[0] потренуватися зі мною?»",
+    "translation": "\\c[1]Приєднатися до \\v[383]\n\n\\c[0]«Божественний Драконе, не бажаєш\n\\c[0] потренуватися зі мною?»",
     "status": "approved",
     "comment": ""
   },
@@ -2720,7 +2720,7 @@
     "comment": ""
   },
   "\\ca \\v[377]\n\\ca\\c[2] \\n[1]'s personality\n\\ca has shifted greatly towards \\v[84]!": {
-    "translation": "\\ca \\v[377]\n\\ca\\c[2] Характер \\n[1]\n\\ca значно змінився в бік \\v[84]!",
+    "translation": "\\ca \\v[377]\n\\ca\\c[2] Особистість \\n[1]\n\\ca значно змінився в бік \\v[84]!",
     "status": "approved",
     "comment": ""
   },
@@ -2985,7 +2985,7 @@
     "comment": ""
   },
   "\\ca Anyway...\n\\ca I am Morgentiana, warrior of the Dragon Folk,\n\\ca at your service.": {
-    "translation": "\\ca Хай там як...\n\\ca Я Моргентіана, воїтелька народу Драконів,\n\\ca до ваших послуг.",
+    "translation": "\\ca Хай там як...\n\\ca Я Морґентіана, воїтелька народу Драконів,\n\\ca до ваших послуг.",
     "status": "approved",
     "comment": ""
   },
@@ -3850,7 +3850,7 @@
     "comment": ""
   },
   "Dragon-Sealing Sword": {
-    "translation": "Меч запечатування драконів",
+    "translation": "Драконоборчий Меч",
     "status": "approved",
     "comment": ""
   },
@@ -3975,12 +3975,12 @@
     "comment": ""
   },
   "\\c[1]Correctional Program \n\n \\c[0]Forcibly reset personality to neutral. \n \\c[0]Available when personality is WILD": {
-    "translation": "\\c[1]Програма виправлення\n\n\\c[0]Примусово скидає характер до нейтрального.\n\\c[0]Доступно, коли характер: «Дика» (WILD).",
+    "translation": "\\c[1]Програма виправлення\n\n\\c[0]Примусово скидає характер до нейтрального.\n\\c[0]Доступно, коли особистість: «Дика» (WILD).",
     "status": "approved",
     "comment": ""
   },
   "\\c[1]Correctional Program \n\n \\c[0]Forcibly reset personality to neutral.\n \\c[0]Available when personality is WILD\n\n \\c[2]\"I don't think \\n[1] needs this right now...\"": {
-    "translation": "\\c[1]Програма виправлення\n\n\\c[0]Примусово скидає характер до нейтрального.\n\\c[0]Доступно, коли характер: «Дика» (WILD).\n\n\\c[2]«Не думаю, що \\n[1] це зараз потрібно...»",
+    "translation": "\\c[1]Програма виправлення\n\n\\c[0]Примусово скидає характер до нейтрального.\n\\c[0]Доступно, коли особистість: «Дика» (WILD).\n\n\\c[2]«Не думаю, що \\n[1] це зараз потрібно...»",
     "status": "approved",
     "comment": ""
   },
@@ -4040,7 +4040,7 @@
     "comment": ""
   },
   "\\ca \\c[2]\\n[1]'s personality returned to neutral!": {
-    "translation": "\\ca \\c[2]Характер \\n[1] знову став нейтральним!",
+    "translation": "\\ca \\c[2]Особистість \\n[1] знову стала нейтральною!",
     "status": "approved",
     "comment": ""
   },
@@ -4600,8 +4600,9 @@
     "comment": ""
   },
   "\\ca\\c[4] \\v[471] -20…\n\\ca\\c[2] \\n[1]'s personality\n\\ca shifted significantly towards \\v[84]!": {
-    "translation": "\\ca\\c[4] \\v[471] -20…\n\\ca\\c[2] Характер \\n[1]\n\\ca суттєво змістився в бік \\v[84]!",
-    "status": "approved"
+    "translation": "\\ca\\c[4] \\v[471] -20…\n\\ca\\c[2] Особистість \\n[1]\n\\ca суттєво змістився в бік \\v[84]!",
+    "status": "approved",
+    "comment": ""
   },
   "Let's survive (\\c[4]\\v[471] -20\\c[0])": {
     "translation": "Головне — вижити (\\c[4]\\v[471] -20\\c[0])",
@@ -4639,7 +4640,7 @@
     "comment": ""
   },
   "\\ca \\n[1] studied\n\\ca with Toly at Quin's.": {
-    "translation": "\\ca \\n[1] навчалась\n\\ca з Толею в Квіна.",
+    "translation": "\\ca \\n[1] навчалась\n\\ca з Толі в Квіна.",
     "status": "approved",
     "comment": ""
   },
@@ -4654,7 +4655,7 @@
     "comment": ""
   },
   "\\c[1]Fighting Small Calamities \n\n \\c[0]Fulfill your duty as the Divine Dragon\n \\c[0]and you might receive some nice rewards": {
-    "translation": "\\c[1]Боротьба з малими лихами \n\n \\c[0]Виконай свій обов’язок Божественного Дракона\n \\c[0]і можливо, отримаєщ гарну винагороду",
+    "translation": "\\c[1]Боротьба з Малими Лихами \n\n \\c[0]Виконай свій обов’язок Божественного Дракона\n \\c[0]і можливо, отримаєщ гарну винагороду",
     "status": "approved",
     "comment": ""
   },
@@ -4684,7 +4685,7 @@
     "comment": ""
   },
   "\\ca \\n[1]'s personality\n\\ca was \\c[2]inclined towards \\v[85]\\c[0], so\n\\ca \\n[1] lightly snacked on the defeated enemy.": {
-    "translation": "\\ca Оскільки за характером \\n[1]\n\\ca схиляється до \\c[2]\\v[85]\\c[0],\n\\ca \\n[1] трохи перекусила переможеним ворогом.",
+    "translation": "\\ca Оскільки особистість \\n[1]\n\\ca схиляється до \\c[2]\\v[85]\\c[0],\n\\ca \\n[1] трохи перекусила переможеним ворогом.",
     "status": "approved",
     "comment": ""
   },
@@ -4694,7 +4695,7 @@
     "comment": ""
   },
   "\\ca \\n[1]'s personality\n\\ca was \\c[2]inclined towards \\v[84]\\c[0], so\n\\ca \\n[1] made a hearty meal of the defeated enemy.": {
-    "translation": "\\ca Оскільки за характером \\n[1]\n\\ca схиляється до \\c[2]\\v[84]\\c[0],\n\\ca \\n[1] добряче наїлася переможеним ворогом.",
+    "translation": "\\ca Оскільки особистість \\n[1]\n\\ca схиляється до \\c[2]\\v[84]\\c[0],\n\\ca \\n[1] добряче наїлася переможеним ворогом.",
     "status": "approved",
     "comment": ""
   },
@@ -4704,7 +4705,7 @@
     "comment": ""
   },
   "\\ca \\n[1]'s personality\n\\ca was \\c[2]heavily inclined towards \\v[84]\\c[0], so\n\\ca \\n[1] completely devoured the defeated enemy.": {
-    "translation": "\\ca Оскільки за характером \\n[1]\n\\ca має сильну схильність до \\c[2]\\v[84]\\c[0],\n\\ca \\n[1] ущент зжерла переможеного ворога.",
+    "translation": "\\ca Оскільки особистість \\n[1]\n\\ca має сильну схильність до \\c[2]\\v[84]\\c[0],\n\\ca \\n[1] ущент зжерла переможеного ворога.",
     "status": "approved",
     "comment": ""
   },
@@ -5854,7 +5855,7 @@
     "comment": ""
   },
   "\\ca \\c[2]Morgentiana will now\n\\ca appear in the village!": {
-    "translation": "\\ca \\c[2]Моргентіана тепер\n\\ca з'явилась в селі!",
+    "translation": "\\ca \\c[2]Морґентіана тепер\n\\ca з'явилась в селі!",
     "status": "approved",
     "comment": ""
   },
@@ -6149,7 +6150,7 @@
     "comment": ""
   },
   "Absorb a scale shed from a Calamity Dragon": {
-    "translation": "Поглинути луску Дракона лиха",
+    "translation": "Поглинути луску Дракона Лиха",
     "status": "approved",
     "comment": ""
   },
@@ -6169,7 +6170,7 @@
     "comment": ""
   },
   "\\c[6] Buff:\\i[144]Star's Blessing \n\\c[1] Those who possess the \\i[144]\\c[20]Star's Blessing\\c[1] \n\\c[1] are less susceptible to debuffs and Breath attacks. \n\\c[1] This blessing cannot be nullified.": {
-    "translation": "\\c[6] Баф:\\i[144]Благословення зірки\n\\c[1] Ті, хто має \\i[144]\\c[20]Благословення зірки\\c[1],\n\\c[1] менш вразливі до негативних ефектів та атак подихом.\n\\c[1] Це благословення неможливо скасувати.",
+    "translation": "\\c[6] Баф:\\i[144]Благословення Зорі\n\\c[1] Ті, хто має \\i[144]\\c[20]Благословення Зорі\\c[1],\n\\c[1] менш вразливі до негативних ефектів та атак подихом.\n\\c[1] Це благословення неможливо скасувати.",
     "status": "approved",
     "comment": ""
   },
@@ -6459,7 +6460,7 @@
     "comment": ""
   },
   "\\c[6] Morgentiana's Research \n\\c[1] Morgentiana regularly investigates upcoming bosses \n\\c[1] and shares their tendencies. \n\\c[1] You can review her research anytime from the calendar screen.": {
-    "translation": "\\c[6] Дослідження Моргентіани\n\\c[1] Моргентіана регулярно вивчає майбутніх босів\n\\c[1] і ділиться інформацією про їхні особливості.\n\\c[1] Ви можете переглянути результати її досліджень у будь-який момент на екрані календаря.",
+    "translation": "\\c[6] Дослідження Морґентіани\n\\c[1] Морґентіана регулярно вивчає майбутніх босів\n\\c[1] і ділиться інформацією про їхні особливості.\n\\c[1] Ви можете переглянути результати її досліджень у будь-який момент на екрані календаря.",
     "status": "approved",
     "comment": ""
   },
@@ -6479,7 +6480,7 @@
     "comment": ""
   },
   "\\c[6] Change in Aura I \n\\c[1] The Divine Dragon’s aura changes about six months after training begins. \n\\c[1] This change does not affect personality or stats.": {
-    "translation": "\\c[6] Зміна аури I\n\\c[1] Аура Божественного дракона змінюється приблизно через шість місяців після початку тренувань.\n\\c[1] Ця зміна не впливає на характер чи характеристики.",
+    "translation": "\\c[6] Зміна аури I\n\\c[1] Аура Божественного дракона змінюється приблизно через шість місяців\n\\c[1] після початку тренувань.\n\\c[1] Ця зміна не впливає на особистість чи характеристики.",
     "status": "approved",
     "comment": ""
   },
@@ -6504,7 +6505,7 @@
     "comment": ""
   },
   "\\c[6]Setting Battle Skills II \n \\c[1]If the Divine Dragon’s personality remains heavily aligned with RULE for a while, \n \\c[1]up to 5 battle skills can be equipped.": {
-    "translation": "\\c[6]Налаштування бойових навичок II\n\\c[1]Якщо характер Божественного Дракона залишається переважно схильним до «Порядного» (RULE),\n\\c[1]можна екіпірувати до 5 бойових навичок.",
+    "translation": "\\c[6]Налаштування бойових навичок II\n\\c[1]Якщо особистість Божественного Дракона \n\\c[1]залишається переважно схильним до «Порядного» (RULE),\n\\c[1]можна екіпірувати до 5 бойових навичок.",
     "status": "approved",
     "comment": ""
   },
@@ -6579,7 +6580,7 @@
     "comment": ""
   },
   "\\c[6] \\v[1404] \n \\c[1] A Dog Folk woman who works in the Woofderful Trading Company's Buyback Division.\n \\c[1] Maltee's senior, she is friendly and approachable,\n \\c[1] with a casual, easygoing manner of speech.\n \\c[1] It's hard to tell because she's always hunched over under her huge backpack,\n \\c[1] but she's actually quite tall.": {
-    "translation": "\\c[6] \\v[1404] \n\\c[1] Представниця собачого народу, яка працює у відділі викупу торговельної компанії «Woofderful». \n\\c[1] Вона — старша колега Мальті; привітна й відкрита до спілкування,\n\\c[1] а її манера говорити — невимушена й проста.\n\\c[1] Це важко помітити, бо вона завжди згорблена під тягарем свого величезного рюкзака,\n\\c[1] але насправді вона досить висока.",
+    "translation": "\\c[6] \\v[1404] \n\\c[1] Представниця собачого народу, яка працює у відділі викупу торговельної компанії «Woofderful». \n\\c[1] Вона — старша колега Мальті, привітна й відкрита до спілкування,\n\\c[1] а її манера говорити — невимушена й проста.\n\\c[1] Це важко помітити, бо вона завжди згорблена під тягарем свого величезного рюкзака,\n\\c[1] але насправді вона досить висока.",
     "status": "approved",
     "comment": ""
   },
@@ -6629,7 +6630,7 @@
     "comment": ""
   },
   "\\ca Oh!\n\\ca Morgy is here!": {
-    "translation": "\\ca О!\n\\ca Моргі тут!",
+    "translation": "\\ca О!\n\\ca Морґі тут!",
     "status": "approved",
     "comment": ""
   },
@@ -6799,7 +6800,7 @@
     "comment": ""
   },
   "\\ca Due to her WILD personality,\n\\ca \\n[1] has been hunting outside.": {
-    "translation": "\\ca Через свій «Дикий» (WILD) характер,\n\\ca \\n[1] полює надворі.",
+    "translation": "\\ca Через свою «Дику» (WILD) особистість,\n\\ca \\n[1] полює надворі.",
     "status": "approved",
     "comment": ""
   },
@@ -6819,7 +6820,7 @@
     "comment": ""
   },
   "\\ca Due to her RULE personality,\n\\ca \\n[1] has been learning things\n\\ca in the village.": {
-    "translation": "\\ca Завдяки «Порядному» (RULE) характеру,\n\\ca \\n[1] здобувала нові знання\n\\ca в цьому селі.",
+    "translation": "\\ca Через свою «Порядну» (RULE) особистість,\n\\ca \\n[1] здобувала нові знання\n\\ca в цьому селі.",
     "status": "approved",
     "comment": ""
   },
@@ -6994,7 +6995,7 @@
     "comment": ""
   },
   "\\ca She seems pleased...\n\\ca\\c[2] \\n[1]'s personality\n\\ca shifted towards \\v[85]!": {
-    "translation": "\\ca Вона виглядає задоволеною...\n\\ca\\c[2] Характер \\n[1]\n\\ca змінився в бік \\v[85]!",
+    "translation": "\\ca Вона виглядає задоволеною...\n\\ca\\c[2] Особистість \\n[1]\n\\ca змінився в бік \\v[85]!",
     "status": "approved",
     "comment": ""
   },
@@ -7194,7 +7195,7 @@
     "comment": ""
   },
   "\\ca I'm Cham, and I'm a Calamity Dragon!♥": {
-    "translation": "\\ca Я Чам, і я Дракон лиха!♥",
+    "translation": "\\ca Я Чам, і я Дракон Лиха!♥",
     "status": "approved",
     "comment": ""
   },
@@ -8424,7 +8425,7 @@
     "comment": ""
   },
   "\\ca\\c[2]Her personality seems a little too WILD.\n\\ca\\c[2]If this keeps up, we might have a problem.": {
-    "translation": "\\ca\\c[2]Її характер здається надто «Диким» (WILD).\n\\ca\\c[2]Якщо так піде далі, ми матимемо клопіт.",
+    "translation": "\\ca\\c[2]Її особистість здається надто «Дикою» (WILD).\n\\ca\\c[2]Якщо так піде далі, ми матимемо клопіт.",
     "status": "approved",
     "comment": ""
   },
@@ -9796,7 +9797,7 @@
     "comment": ""
   },
   "\\ca \\c[2]The Calamity Dragon who commands curses\\c[0]...": {
-    "translation": "\\ca \\c[2]Дракон лиха, який керує прокляттями\\c[0]...",
+    "translation": "\\ca \\c[2]Дракон Лиха, який керує прокляттями\\c[0]...",
     "status": "approved",
     "comment": ""
   },
@@ -9806,12 +9807,12 @@
     "comment": ""
   },
   "\\ca \\c[2]The Calamity Dragon who commands logic\\c[0]...": {
-    "translation": "\\ca \\c[2]Дракон лиха, який керує логікою\\c[0]...",
+    "translation": "\\ca \\c[2]Дракон Лиха, який керує логікою\\c[0]...",
     "status": "approved",
     "comment": ""
   },
   "\\ca I do hope we are able to speak with\n\\ca the next Calamity Dragon about\n\\ca the Dragon-Sealing Sword...": {
-    "translation": "\\ca Сподіваюся, нам вдасться поговорити з\n\\ca наступним Драконом Лиха про\n\\ca Меч, що запечатує драконів...",
+    "translation": "\\ca Сподіваюся, нам вдасться поговорити з\n\\ca наступним Драконом Лиха про\n\\ca Драконоборчий Меч...",
     "status": "approved",
     "comment": ""
   },
@@ -9931,7 +9932,7 @@
     "comment": ""
   },
   "\\ca The \"Dragon-Sealing Sword\".": {
-    "translation": "\\ca «Меч Запечатування Дракона».",
+    "translation": "\\ca «Драконоборчий Меч».",
     "status": "approved",
     "comment": ""
   },
@@ -9951,7 +9952,7 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword is something\n\\ca only a select few among the Dragon Folk\n\\ca should even know of...": {
-    "translation": "\\ca Меч, що запечатує дракона, — це таємниця,\n\\ca відома лише небагатьом обраним\n\\ca з-поміж Драконячого Роду...",
+    "translation": "\\ca Драконоборчий Меч — це таємниця,\n\\ca відома лише небагатьом обраним\n\\ca з-поміж Драконячого Роду...",
     "status": "approved",
     "comment": ""
   },
@@ -10226,7 +10227,7 @@
     "comment": ""
   },
   "\\ca ...You okay there, Morgy?": {
-    "translation": "\\ca ...Моргі, з тобою все гаразд?",
+    "translation": "\\ca ...Морґі, з тобою все гаразд?",
     "status": "approved",
     "comment": ""
   },
@@ -10501,7 +10502,7 @@
     "comment": ""
   },
   "\\ca Morgy, \\v[879]！": {
-    "translation": "\\ca Моргі, \\v[879]！",
+    "translation": "\\ca Морґі, \\v[879]！",
     "status": "approved",
     "comment": ""
   },
@@ -11316,7 +11317,7 @@
     "comment": ""
   },
   "\\ca You can sense \\n[1]’s fervor\n\\ca for Morgentiana to reconsider\n\\ca the Divine Dragon.": {
-    "translation": "\\ca Відчувається палкий запал \\n[1]\n\\ca переконати Моргентіану переглянути своє ставлення\n\\ca до Божественного Дракона.",
+    "translation": "\\ca Відчувається палкий запал \\n[1]\n\\ca переконати Морґентіану переглянути своє ставлення\n\\ca до Божественного Дракона.",
     "status": "approved",
     "comment": ""
   },
@@ -11431,7 +11432,7 @@
     "comment": ""
   },
   "\\ca We'll be fine, Morgy!": {
-    "translation": "\\ca У нас все буде добре, Моргі!",
+    "translation": "\\ca У нас все буде добре, Морґі!",
     "status": "approved",
     "comment": ""
   },
@@ -11486,7 +11487,7 @@
     "comment": ""
   },
   "\\ca And it doesn't hurt to make\n\\ca you proud of me, Morgy!": {
-    "translation": "\\ca Та й мені тільки в радість,\n\\ca якщо ти будеш гордитися мною, Моргі!",
+    "translation": "\\ca Та й мені тільки в радість,\n\\ca якщо ти будеш гордитися мною, Морґі!",
     "status": "approved",
     "comment": ""
   },
@@ -12391,7 +12392,7 @@
     "comment": ""
   },
   "\\ca The Calamity Dragons—\n\\ca or rather, all of us...": {
-    "translation": "\\ca Дракони лиха—\n\\ca точніше, всі ми...",
+    "translation": "\\ca Дракони Лиха—\n\\ca точніше, всі ми...",
     "status": "approved",
     "comment": ""
   },
@@ -12551,7 +12552,7 @@
     "comment": ""
   },
   "\\ca As a dragon,\n\\ca you cannot escape the power\n\\ca of the Dragon-Sealing Sword!": {
-    "translation": "\\ca Як і будь-якому дракону,\n\\ca тобі не уникнути сили\n\\ca Меча Запечатування Драконів!",
+    "translation": "\\ca Як і будь-якому дракону,\n\\ca тобі не уникнути сили\n\\ca Драконоборчого Меча!",
     "status": "approved",
     "comment": ""
   },
@@ -12571,7 +12572,7 @@
     "comment": ""
   },
   "\\ca M-Morgy...!": {
-    "translation": "\\ca М-Моргі...!",
+    "translation": "\\ca М-Морґі...!",
     "status": "approved",
     "comment": ""
   },
@@ -12661,7 +12662,7 @@
     "comment": ""
   },
   "\\ca ...This Dragon-Sealing Sword is\n\\ca a truly special magic sword that only\n\\ca a select few are permitted to wield...": {
-    "translation": "\\ca ...Цей Меч Запечатування Драконів —\n\\ca воістину особливий магічний клинок, володіти яким\n\\ca дозволено лише обраним...",
+    "translation": "\\ca ...Цей Драконоборчий Меч —\n\\ca воістину особливий магічний клинок, володіти яким\n\\ca дозволено лише обраним...",
     "status": "approved",
     "comment": ""
   },
@@ -12811,7 +12812,7 @@
     "comment": ""
   },
   "\\ca \\n[1]'s personality was pretty unbalanced,\n\\ca but it seems to have evened out\n\\ca a bit more recently.": {
-    "translation": "\\ca Характер \\n[1] був доволі неврівноваженим,\n\\ca але останнім часом, схоже,\n\\ca трохи вирівнявся.",
+    "translation": "\\ca Особистість \\n[1] була доволі неврівноваженою,\n\\ca але останнім часом, схоже,\n\\ca трохи вирівнялась.",
     "status": "approved",
     "comment": ""
   },
@@ -12986,7 +12987,7 @@
     "comment": ""
   },
   "\\ca There were some who were born and raised in the wild,\n\\ca only to be defeated by a Calamity Dragon not even\n\\ca half a year later...": {
-    "translation": "\\ca Деякі народжувалися й росли дикунками в глушині,\n\\ca але навіть пів року не минало,\n\\ca як їх нищив Дракон Катастрофи...",
+    "translation": "\\ca Деякі народжувалися й росли дикунками в глушині,\n\\ca але навіть пів року не минало,\n\\ca як їх нищив Дракон Лиха...",
     "status": "approved",
     "comment": ""
   },
@@ -13241,7 +13242,7 @@
     "comment": ""
   },
   "\\ca ...Oh well...\n\\ca Divine Dragon, I'm \\v[935] the Calamity Dragon...\n\\ca Tee hee...": {
-    "translation": "\\ca ...Ну що ж...\n\\ca Божественний драконе, я \\v[935], Дракон лиха...\n\\ca Хі-хі...",
+    "translation": "\\ca ...Ну що ж...\n\\ca Божественний драконе, я \\v[935], Дракон Лиха...\n\\ca Хі-хі...",
     "status": "approved",
     "comment": ""
   },
@@ -13316,7 +13317,7 @@
     "comment": ""
   },
   "\\ca we were born from the earth as Divine Dragons,\n\\ca so we've always had the Star's Blessing...": {
-    "translation": "\\ca ми народилися з землі як Божественні Дракони,\n\\ca тому ми завжди мали Благословення Зірки...",
+    "translation": "\\ca ми народилися з землі як Божественні Дракони,\n\\ca тому ми завжди мали Благословення Зорі...",
     "status": "approved",
     "comment": ""
   },
@@ -13336,7 +13337,7 @@
     "comment": ""
   },
   "\\ca \\c[2]We defeated \\v[935], Calamity Dragon of Power,\n\\ca and averted the World's Doom!": {
-    "translation": "\\ca \\c[2]Ми здолали \\v[935], Дракона лиха Сили,\n\\ca й відвернули загибель світу!",
+    "translation": "\\ca \\c[2]Ми здолали \\v[935], Дракона Лиха Сили,\n\\ca й відвернули загибель світу!",
     "status": "approved",
     "comment": ""
   },
@@ -14316,7 +14317,7 @@
     "comment": ""
   },
   "\\c[20]Tutorial: Ignoring Commands \n \\c[1]When the Divine Dragon's personality leans towards WILD, \n \\c[1]she will occasionally ignore your orders and instead \n \\c[1]spend her turn using a random available skill. \n\n \\c[1]The further she leans towards WILD, \n \\c[1]the more frequently this will occur, so be careful.": {
-    "translation": "\\c[20]Навчання: Ігнорування команд\n\\c[1]Коли характер Божественного Дракона схиляється до «Дикого» (WILD),\n\\c[1]вона може іноді ігнорувати ваші накази й натомість\n\\c[1]витрачати свій хід на випадкову доступну навичку. \n\n\\c[1]Що сильніше її характер схиляється до «Дикого» (WILD),\n\\c[1]то частіше це траплятиметься, тому будьте обережні.",
+    "translation": "\\c[20]Навчання: Ігнорування команд\n\\c[1]Коли особистість Божественного Дракона схиляється до «Дикої» (WILD),\n\\c[1]вона може іноді ігнорувати ваші накази й натомість\n\\c[1]витрачати свій хід на випадкову доступну навичку. \n\n\\c[1]Що сильніше її особистість схиляється до «Дикої» (WILD),\n\\c[1]то частіше це траплятиметься, тому будьте обережні.",
     "status": "approved",
     "comment": ""
   },
@@ -14391,7 +14392,7 @@
     "comment": ""
   },
   "\\ca Once it was deemed impossible for her to live\n\\ca in the village, we moved to a spot on Dragon Mountain\n\\ca Morgentiana showed us, but...": {
-    "translation": "\\ca Коли стало зрозуміло, що в селі їй жити\n\\ca більше неможливо, ми перебралися на Драконячу гору,\n\\ca в місце, яке показала нам Моргентіана, але...",
+    "translation": "\\ca Коли стало зрозуміло, що в селі їй жити\n\\ca більше неможливо, ми перебралися на Драконячу гору,\n\\ca в місце, яке показала нам Морґентіана, але...",
     "status": "approved",
     "comment": ""
   },
@@ -14441,7 +14442,7 @@
     "comment": ""
   },
   "\\ca We can use the Dragon-Sealing Sword\n\\ca to seal \\n[1] away.": {
-    "translation": "\\ca Можемо скористатися Мечем Драконячої Печаті,\n\\ca щоб запечатати \\n[1].",
+    "translation": "\\ca Ми можемо використати Драконоборчий Меч,\n\\ca щоб запечатати \\n[1].",
     "status": "approved",
     "comment": ""
   },
@@ -14536,12 +14537,12 @@
     "comment": ""
   },
   "\\ca Indeed.\n\\ca My name is Morgentiana.\n\\ca Though...": {
-    "translation": "\\ca Саме так.\n\\ca Мене звати Моргентіана.\n\\ca Втім...",
+    "translation": "\\ca Саме так.\n\\ca Мене звати Морґентіана.\n\\ca Втім...",
     "status": "approved",
     "comment": ""
   },
   "\\ca I am from another world,\n\\ca a different Morgentiana from the one you know,\n\\ca to be clear.": {
-    "translation": "\\ca Я з іншого світу —\n\\ca інша Моргентіана, не та, яку ти знаєш,\n\\ca якщо говорити точно.",
+    "translation": "\\ca Я з іншого світу —\n\\ca інша Морґентіана, не та, яку ти знаєш,\n\\ca якщо говорити точно.",
     "status": "approved",
     "comment": ""
   },
@@ -14671,7 +14672,7 @@
     "comment": ""
   },
   "\\ca ...If I become a Calamity Dragon,\n\\ca then I won't cause any more trouble\n\\ca for \\n[2] and Morgy...?": {
-    "translation": "\\ca ...Якщо я стану Драконом Лиха,\n\\ca то більше не завдам клопоту\n\\ca \\n[2] та Моргі...?",
+    "translation": "\\ca ...Якщо я стану Драконом Лиха,\n\\ca то більше не завдам клопоту\n\\ca \\n[2] та Морґі...?",
     "status": "approved",
     "comment": ""
   },
@@ -14711,7 +14712,7 @@
     "comment": ""
   },
   "\\ca Can you bring yourself to use\n\\ca the Dragon-Sealing Sword?": {
-    "translation": "\\ca Чи зможеш ти змусити себе використати\n\\ca Меч, що запечатує дракона?",
+    "translation": "\\ca Чи зможеш ти змусити себе використати\n\\ca Драконоборчий Меч?",
     "status": "approved",
     "comment": ""
   },
@@ -14726,7 +14727,7 @@
     "comment": ""
   },
   "\\ca \\n[2]...\n\\ca Morgy...": {
-    "translation": "\\ca \\n[2]...\n\\ca Моргі...",
+    "translation": "\\ca \\n[2]...\n\\ca Морґі...",
     "status": "approved",
     "comment": ""
   },
@@ -14796,7 +14797,7 @@
     "comment": ""
   },
   "\"...Another Morgentiana...?!\"": {
-    "translation": "«...Ще одна Моргентіана...?!»",
+    "translation": "«...Ще одна Морґентіана...?!»",
     "status": "approved",
     "comment": ""
   },
@@ -14981,7 +14982,7 @@
     "comment": ""
   },
   "\\c[20]Tutorial: Morgentiana's Research \n \\c[1]Morgentiana regularly investigates upcoming bosses \n \\c[1]and shares their tendencies. \n\n \\c[1]You can review her research anytime from the calendar screen.": {
-    "translation": "\\c[20]Навчання: Дослідження Моргенціани \n\\c[1]Моргентіана регулярно досліджує майбутніх босів \n\\c[1]і поділяє їхні тенденції. \n\n\\c[1]Ви можете будь-коли переглянути її дослідження на екрані календаря.",
+    "translation": "\\c[20]Навчання: Дослідження Морґенціани \n\\c[1]Морґентіана регулярно досліджує майбутніх босів \n\\c[1]і поділяє їхні тенденції. \n\n\\c[1]Ви можете будь-коли переглянути її дослідження на екрані календаря.",
     "status": "approved",
     "comment": ""
   },
@@ -16585,7 +16586,7 @@
     "comment": ""
   },
   "\\ca \\v[1063]!\n\\ca\\c[2] \\n[1]'s personality\n\\ca shifted significantly towards \\v[84]!": {
-    "translation": "\\ca \\v[1063]!\n\\ca\\c[2] Характер \\n[1]\n\\ca суттєво змінився в бік \\v[84]!",
+    "translation": "\\ca \\v[1063]!\n\\ca\\c[2] Особистість \\n[1]\n\\ca суттєво змінився в бік \\v[84]!",
     "status": "approved",
     "comment": ""
   },
@@ -17350,7 +17351,7 @@
     "comment": ""
   },
   "\\ca Naturally, you likewise know precious little\n\\ca of the peculiar Morgentiana who leads them...": {
-    "translation": "\\ca Звісно, тобі так само вкрай мало відомо\n\\ca й про дивну Моргентіану, яка веде їх за собою...",
+    "translation": "\\ca Звісно, тобі так само вкрай мало відомо\n\\ca й про дивну Морґентіану, яка веде їх за собою...",
     "status": "approved",
     "comment": ""
   },
@@ -19890,7 +19891,7 @@
     "comment": ""
   },
   "\\ca \\c[2]We defeated \\v[1315], Calamity Dragon of Blossoms,\n\\ca and averted the World's Doom!": {
-    "translation": "\\ca \\c[2]Ми здолали \\v[1315], Дракона лиха квітів,\n\\ca і відвернули загибель світу!",
+    "translation": "\\ca \\c[2]Ми здолали \\v[1315], Дракона Лиха квітів,\n\\ca і відвернули загибель світу!",
     "status": "approved",
     "comment": ""
   },
@@ -19995,7 +19996,7 @@
     "comment": ""
   },
   "\\ca Due to her personality evening out,\n\\ca the number of battle skills \\n[1] can set\n\\ca returned to 4...": {
-    "translation": "\\ca Оскільки її характер урівноважився,\n\\ca кількість бойових навичок, доступних для \\n[1],\n\\ca знову скоротилася до 4...",
+    "translation": "\\ca Оскільки її особистість урівноважилась,\n\\ca кількість бойових навичок, доступних для \\n[1],\n\\ca знову скоротилася до 4...",
     "status": "approved",
     "comment": ""
   },
@@ -20348,7 +20349,7 @@
     "status": "approved"
   },
   "\\ca She said that I can draw out the true power\n\\ca of the Star's Key now, but...": {
-    "translation": "\\ca Вона сказала, що тепер я можу вивільнити\n\\ca справжню силу Ключа Зірки, але...",
+    "translation": "\\ca Вона сказала, що тепер я можу вивільнити\n\\ca справжню силу Ключа Зорі, але...",
     "status": "approved",
     "comment": ""
   },
@@ -20423,7 +20424,7 @@
     "comment": ""
   },
   "\\ca As if in response to the Star's Key,\n\\ca Morgentiana's Dragon-Sealing Sword\n\\ca also began to glow!": {
-    "translation": "\\ca Ніби у відповідь на Зірковий ключ,\n\\ca Меч Моргенціани, що запечатує дракона\n\\ca також почав світитися!",
+    "translation": "\\ca Ніби у відповідь на Ключ Зорі,\n\\ca Драконоборчий Меч Морґенціани\n\\ca також почав світитися!",
     "status": "approved",
     "comment": ""
   },
@@ -20433,7 +20434,7 @@
     "comment": ""
   },
   "\\ca ...In the blink of an eye,\n\\ca Morgentiana and I found that we had been transported\n\\ca to a mysterious space...": {
-    "translation": "\\ca ...В одну мить\n\\ca ми з Моргентіаною опинилися перенесені\n\\ca у таємничий простір...",
+    "translation": "\\ca ...В одну мить\n\\ca ми з Морґентіаною опинилися перенесені\n\\ca у таємничий простір...",
     "status": "approved",
     "comment": ""
   },
@@ -20448,7 +20449,7 @@
     "comment": ""
   },
   "\\ca Greetings, \\n[2]...\n\\ca And to you Morgentiana...\n\\ca wielder of the Dragon-Sealing Sword.": {
-    "translation": "\\ca Вітаю, \\n[2]...\n\\ca І тебе, Морґентіано...\n\\ca володарко Меча Запечатування Драконів.",
+    "translation": "\\ca Вітаю, \\n[2]...\n\\ca І тебе, Морґентіано...\n\\ca володарко Драконоборчого Меча.",
     "status": "approved",
     "comment": ""
   },
@@ -20463,7 +20464,7 @@
     "comment": ""
   },
   "\\ca Morgentiana...\n\\ca Hold on tight to the Dragon-Sealing Sword, please.": {
-    "translation": "\\ca Моргентіана...\n\\ca Будь ласка, тримайся міцніше за Меч Дракона-Печаті.",
+    "translation": "\\ca Морґентіана... Будь ласка, \n\\ca тримайся міцніше за Драконоборчий Меч.",
     "status": "approved",
     "comment": ""
   },
@@ -20488,7 +20489,7 @@
     "comment": ""
   },
   "\\ca How could the Morgentiana from this world\n\\ca possibly even know that name...?": {
-    "translation": "\\ca Як Моргентіана з цього світу\n\\ca взагалі могла дізнатися це ім'я...?",
+    "translation": "\\ca Як Морґентіана з цього світу\n\\ca взагалі могла дізнатися це ім'я...?",
     "status": "approved",
     "comment": ""
   },
@@ -20543,7 +20544,7 @@
     "comment": ""
   },
   "\\ca This can be prevented, but it will require\n\\ca both the power of your Dragon-Sealing Sword and that\n\\ca of the Star's Key possessed by \\n[2].": {
-    "translation": "\\ca Цьому можна запобігти, але для цього знадобиться\n\\ca як сила твого Меча, що запечатує драконів, так і\n\\ca сила Ключа Зірки, яким володіє \\n[2].",
+    "translation": "\\ca Цьому можна запобігти, але для цього знадобиться\n\\ca як сила твого Драконоборчого Меча так і\n\\ca сила Ключа Зорі, яким володіє \\n[2].",
     "status": "approved",
     "comment": ""
   },
@@ -20568,7 +20569,7 @@
     "comment": ""
   },
   "\\ca \\c[2]Awaken the Dragon-Sealing Sword,\n\\ca then head to the peak of Dragon Mountain...": {
-    "translation": "\\ca \\c[2]Пробудити меч-запечатувач дракона,\n\\ca тоді вирушайте на вершину Гори Дракона...",
+    "translation": "\\ca \\c[2]Пробудити Драконоборчий Меч,\n\\ca а тоді прямуйте до вершини Драконячої гори...",
     "status": "approved",
     "comment": ""
   },
@@ -20633,7 +20634,7 @@
     "comment": ""
   },
   "\\ca \\c[2]\"Awaken the Dragon-Sealing Sword,\n\\ca then head to the peak of Dragon Mountain,\"\n\\ca \\c[0]was it?": {
-    "translation": "\\ca \\c[2]\"Пробуди меч-запечатувач дракона,\n\\ca тоді вирушайте на вершину Гори Дракона,\"\n\\ca \\c[0]чи як там було?",
+    "translation": "\\ca \\c[2]\"Пробуди Драконоборчий Меч,\n\\ca тоді вирушайте на вершину Гори Дракона,\"\n\\ca \\c[0]чи як там було?",
     "status": "approved",
     "comment": ""
   },
@@ -20718,12 +20719,12 @@
     "comment": ""
   },
   "\"This is my friend, Morgentiana.\"": {
-    "translation": "«Це моя подруга, Моргентіана.»",
+    "translation": "«Це моя подруга, Морґентіана.»",
     "status": "approved",
     "comment": ""
   },
   "\"This is Morgentiana. She's my girlfriend.\"": {
-    "translation": "«Це Моргентіана. Вона моя дівчина.»",
+    "translation": "«Це Морґентіана. Вона моя дівчина.»",
     "status": "approved",
     "comment": ""
   },
@@ -20733,12 +20734,12 @@
     "comment": ""
   },
   "\\ca It's Morgy!": {
-    "translation": "\\ca Це Моргі!",
+    "translation": "\\ca Це Морґі!",
     "status": "approved",
     "comment": ""
   },
   "\\ca Heh, \"Morgy\", you say...": {
-    "translation": "\\ca Хе, \"Моргі\", ти кажеш...",
+    "translation": "\\ca Хе, \"Морґі\", ти кажеш...",
     "status": "approved",
     "comment": ""
   },
@@ -20753,7 +20754,7 @@
     "comment": ""
   },
   "\\ca \\c[2]\"Awaken the Dragon-Sealing Sword,\n\\ca then head to the peak of Dragon Mountain\"\\c[0]...": {
-    "translation": "\\ca \\c[2]\"Пробуди меч-запечатувач дракона,\n\\ca тоді вирушайте на вершину Гори Дракона\"\\c[0]...",
+    "translation": "\\ca \\c[2]\"Пробуди Драконоборчий Меч,\n\\ca тоді вирушайте на вершину Гори Дракона\"\\c[0]...",
     "status": "approved",
     "comment": ""
   },
@@ -20768,7 +20769,7 @@
     "comment": ""
   },
   "\\ca But \"awaken the Dragon-Sealing Sword\"...?\n\\ca Do you perhaps know what it was she meant?": {
-    "translation": "\\ca Але «розбудити Меч, що запечатує дракона»...?\n\\ca Ти, мабуть, знаєш, що вона мала на увазі?",
+    "translation": "\\ca Але «розбудити Драконоборчий Меч»...?\n\\ca Ти, мабуть, знаєш, що вона мала на увазі?",
     "status": "approved",
     "comment": ""
   },
@@ -20778,7 +20779,7 @@
     "comment": ""
   },
   "\\ca Well, no need for worry. As luck would have it,\n\\ca I know of someone with more knowledge\n\\ca of the Dragon-Sealing Sword than even I.": {
-    "translation": "\\ca Що ж, хвилюватися не варто. Як на щастя,\n\\ca Я знаю когось із більшими знаннями\n\\ca Меча-Запечатування Дракона, ніж навіть я.",
+    "translation": "\\ca Що ж, хвилюватися не варто. Як на щастя,\n\\ca Я знаю когось із більшими знаннями\n\\ca Драконоборчого Меча, ніж навіть я.",
     "status": "approved",
     "comment": ""
   },
@@ -20788,7 +20789,7 @@
     "comment": ""
   },
   "\\ca In truth, until just recently, he was the wielder\n\\ca of the Dragon-Sealing Sword and not I.": {
-    "translation": "\\ca Насправді, донедавна саме він володів\n\\ca Мечем, що запечатує дракона, а не я.",
+    "translation": "\\ca Насправді, донедавна саме він володів\n\\ca Драконоборчим Мечем, а не я.",
     "status": "approved",
     "comment": ""
   },
@@ -20798,7 +20799,7 @@
     "comment": ""
   },
   "\\ca Thus, he passed on the Dragon-Sealing Sword\n\\ca to a new generation—to me, his daughter.\n\\ca ...This was not so long ago.": {
-    "translation": "\\ca Тож він передав Меч, що запечатує дракона,\n\\ca новому поколінню — мені, своїй дочці.\n\\ca ...Це було зовсім нещодавно.",
+    "translation": "\\ca Тож він передав Драконоборчий Меч\n\\ca новому поколінню — мені, своїй дочці.\n\\ca ...Це було зовсім нещодавно.",
     "status": "approved",
     "comment": ""
   },
@@ -20813,7 +20814,7 @@
     "comment": ""
   },
   "\\ca There, we will ask my father to tell us more about\n\\ca the Dragon-Sealing Sword. That is the only way.": {
-    "translation": "\\ca Там ми попросимо мого батька розповісти нам більше про\n\\ca Меч Запечатування Драконів. Це єдиний шлях.",
+    "translation": "\\ca Там ми попросимо мого батька розповісти нам більше про\n\\ca Драконоборчий Меч. Це єдиний шлях.",
     "status": "approved",
     "comment": ""
   },
@@ -20918,7 +20919,7 @@
     "comment": ""
   },
   "\\ca ...Yeah, it's pretty complicated,\n\\ca even for Morgentiana and me...": {
-    "translation": "\\ca ...Так, це досить складно,\n\\ca навіть для нас з Моргентіаною...",
+    "translation": "\\ca ...Так, це досить складно,\n\\ca навіть для нас з Морґентіаною...",
     "status": "approved",
     "comment": ""
   },
@@ -21038,7 +21039,7 @@
     "comment": ""
   },
   "\\ca Yes, I know, Tia. You mean to ask about\n\\ca the Dragon-Sealing Sword, I presume?": {
-    "translation": "\\ca Так, я знаю, Тіа. Ти хочеш спитати про\n\\ca Меч Запечатування Драконів, я гадаю?",
+    "translation": "\\ca Так, я знаю, Тіа. Ти хочеш спитати про\n\\ca Драконоборчий Меч, я гадаю?",
     "status": "approved",
     "comment": ""
   },
@@ -21078,7 +21079,7 @@
     "comment": ""
   },
   "\\ca But, first, a little review.\n\\ca Tia, tell them all that you know\n\\ca of the Dragon-Sealing Sword.": {
-    "translation": "\\ca Але спершу невеличке нагадування.\n\\ca Тіа, розкажи їм усе, що ти знаєш\n\\ca про Меч Запечатування Драконів.",
+    "translation": "\\ca Але спершу невеличке нагадування.\n\\ca Тіа, розкажи їм усе, що ти знаєш\n\\ca про Драконоборчий Меч.",
     "status": "approved",
     "comment": ""
   },
@@ -21088,7 +21089,7 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword...is exactly as it sounds.\n\\ca It is a sword with the power to seal dragons.": {
-    "translation": "\\ca Меч Запечатування Драконів... саме такий, як звучить його назва.\n\\ca Це меч із силою сковувати драконів.",
+    "translation": "\\ca Драконоборчий Меч... саме такий, як звучить його назва.\n\\ca Це меч із силою сковувати драконів.",
     "status": "approved",
     "comment": ""
   },
@@ -21098,7 +21099,7 @@
     "comment": ""
   },
   "\\ca The reason for this is simple: The Dragon-Sealing Sword is made from the bones\n\\ca of the first Divine Dragon, the great ancestor of us Dragon Folk.": {
-    "translation": "\\ca Причина проста: Меч Запечатування Драконів викувано з кісток\n\\ca першої Божественної Дракониці, великої прародительки нашого Драконячого Народу.",
+    "translation": "\\ca Причина проста: Драконоборчий Меч викувано з кісток\n\\ca першої Божественної Дракониці, великої прародительки нашого Драконячого Народу.",
     "status": "approved",
     "comment": ""
   },
@@ -21128,7 +21129,7 @@
     "comment": ""
   },
   "\\ca Well, in short, the Dragon-Sealing Sword\n\\ca is a super-amazing sword made from the bones\n\\ca of a super-old Divine Dragon.": {
-    "translation": "\\ca Ну, якщо коротко, Меч Запечатування Драконів —\n\\ca це суперкрутий меч, зроблений із кісток\n\\ca супердавньої Божественної Дракониці.",
+    "translation": "\\ca Ну, якщо коротко, Драконоборчий Меч —\n\\ca це суперкрутий меч, зроблений із кісток\n\\ca супердавньої Божественної Дракониці.",
     "status": "approved",
     "comment": ""
   },
@@ -21143,7 +21144,7 @@
     "comment": ""
   },
   "\\ca But, Father...what could be meant by\n\\ca \"awaken the Dragon-Sealing Sword\"?": {
-    "translation": "\\ca Але, батьку... що може означати\n\\ca «пробудити Меч Запечатування Драконів»?",
+    "translation": "\\ca Але, батьку... що може означати\n\\ca «пробудити Драконоборчий Меч»?",
     "status": "approved",
     "comment": ""
   },
@@ -21163,7 +21164,7 @@
     "comment": ""
   },
   "\\ca You may now be the wielder\n\\ca of the Dragon-Sealing Sword, but you are still far too\n\\ca young to hear about such a thing, my little Tia.": {
-    "translation": "\\ca Можливо, зараз ти й володієш\n\\ca Мечем Запечатування Драконів, та ти досі надто\n\\ca юна, щоб чути про такі речі, моя маленька Тіа.",
+    "translation": "\\ca Можливо, зараз ти й володієш\n\\ca Драконоборчим Мечем, та ти досі надто\n\\ca юна, щоб чути про такі речі, моя маленька Тіа.",
     "status": "approved",
     "comment": ""
   },
@@ -21193,7 +21194,7 @@
     "comment": ""
   },
   "\\ca ...\\.\"Awakening\" the Dragon-Sealing Sword\n\\ca is surely a reference to unleashing its second tier.": {
-    "translation": "\\ca ...\\«Пробудження» Меча Запечатування Драконів —\n\\ca це, без сумніву, натяк на вивільнення його другого ступеня.",
+    "translation": "\\ca ...\\«Пробудження» Драконоборчого Меча —\n\\ca це, без сумніву, натяк на вивільнення його другого ступеня.",
     "status": "approved",
     "comment": ""
   },
@@ -21208,12 +21209,12 @@
     "comment": ""
   },
   "\\ca There are tiers to the power\n\\ca of the Dragon-Sealing Sword...?": {
-    "translation": "\\ca У сили Меча Запечатування Драконів\n\\ca є кілька ступенів...?",
+    "translation": "\\ca У сили Драконоборчого Меча\n\\ca є кілька ступенів...?",
     "status": "approved",
     "comment": ""
   },
   "\\ca There is the base Dragon-Sealing Sword,\n\\ca what one might call its first tier.": {
-    "translation": "\\ca Існує базовий Меч Запечатування Драконів —\n\\ca те, що можна назвати його першим ступенем.",
+    "translation": "\\ca Існує базовий Драконоборчий Меч —\n\\ca те, що можна назвати його першим ступенем.",
     "status": "approved",
     "comment": ""
   },
@@ -21233,7 +21234,7 @@
     "comment": ""
   },
   "\\ca Think for a moment: Why must\n\\ca the Dragon-Sealing Sword possess\n\\ca the power to seal dragons?": {
-    "translation": "\\ca Подумайте на мить: чому саме\n\\ca Меч Запечатування Драконів мусить володіти\n\\ca силою сковувати драконів?",
+    "translation": "\\ca Подумайте на мить: чому саме\n\\ca Драконоборчий Меч мусить володіти\n\\ca силою сковувати драконів?",
     "status": "approved",
     "comment": ""
   },
@@ -21378,7 +21379,7 @@
     "comment": ""
   },
   "\\ca Well, we now know that the Dragon-Sealing Sword\n\\ca is an object created for the purpose\n\\ca of sealing away Divine Dragons.": {
-    "translation": "\\ca Що ж, тепер ми знаємо, що Меч Запечатування Драконів —\n\\ca це річ, створена заради того,\n\\ca щоб сковувати Божественних Драконів.",
+    "translation": "\\ca Що ж, тепер ми знаємо, що Драконоборчий Меч —\n\\ca це річ, створена заради того,\n\\ca щоб сковувати Божественних Драконів.",
     "status": "approved",
     "comment": ""
   },
@@ -21393,7 +21394,7 @@
     "comment": ""
   },
   "\\ca \"Awaken the Dragon-Sealing Sword\" would mean\n\\ca slaying \\n[1]...": {
-    "translation": "\\ca «Пробудити Меч Запечатування Драконів» означатиме\n\\ca вбити \\n[1]...",
+    "translation": "\\ca «Пробудити Драконоборчий Меч» означатиме\n\\ca вбити \\n[1]...",
     "status": "approved",
     "comment": ""
   },
@@ -21403,7 +21404,7 @@
     "comment": ""
   },
   "\\ca After being awakened to the second tier, it is said\n\\ca that the Dragon-Sealing Sword will have power equal\n\\ca to a Divine Dragon for roughly one hundred years.": {
-    "translation": "\\ca Подейкують, що після пробудження до другого ступеня\n\\ca Меч Запечатування Драконів отримує силу, рівну\n\\ca Божественному Дракону, десь на сотню років.",
+    "translation": "\\ca Подейкують, що після пробудження до другого ступеня\n\\ca Драконоборчий Меч отримує силу, рівну\n\\ca Божественному Дракону, десь на сотню років.",
     "status": "approved",
     "comment": ""
   },
@@ -21418,7 +21419,7 @@
     "comment": ""
   },
   "\\ca ...That is all that I know of the secrets\n\\ca of the Dragon-Sealing Sword.": {
-    "translation": "\\ca ...Це все, що мені відомо про таємниці\n\\ca Меча Запечатування Драконів.",
+    "translation": "\\ca ...Це все, що мені відомо про таємниці\n\\ca Драконоборчого Меча.",
     "status": "approved",
     "comment": ""
   },
@@ -21438,12 +21439,12 @@
     "comment": ""
   },
   "\\ca We now know that \"awakening\"\n\\ca the Dragon-Sealing Sword means causing it\n\\ca to reach its second tier...": {
-    "translation": "\\ca Тепер ми знаємо, що «пробудження»\n\\ca Меча Запечатування Драконів означає переведення його\n\\ca на другий ступінь...",
+    "translation": "\\ca Тепер ми знаємо, що «пробудження»\n\\ca Драконоборчого Меча означає переведення його\n\\ca на другий ступінь...",
     "status": "approved",
     "comment": ""
   },
   "\\ca But to do that, \\c[2]the Dragon-Sealing Sword\n\\ca needs to absorb the power of a Divine Dragon\\c[0]...": {
-    "translation": "\\ca Але для цього \\c[2]Меч Запечатування Драконів\n\\ca має ввібрати силу Божественного Дракона\\c[0]...",
+    "translation": "\\ca Але для цього \\c[2]Драконоборчий Меч\n\\ca має ввібрати силу Божественного Дракона\\c[0]...",
     "status": "approved",
     "comment": ""
   },
@@ -21503,7 +21504,7 @@
     "comment": ""
   },
   "\\ca Then, this individual must be\n\\ca the Calamity Dragon Cham...\n\\ca A former Divine Dragon from some other world...": {
-    "translation": "\\ca Тоді ця особа має бути\n\\ca Дракон лиха Чам...\n\\ca Колишній Божественний Дракон з іншого світу...",
+    "translation": "\\ca Тоді ця особа має бути\n\\ca Дракон Лиха Чам...\n\\ca Колишній Божественний Дракон з іншого світу...",
     "status": "approved",
     "comment": ""
   },
@@ -21598,7 +21599,7 @@
     "comment": ""
   },
   "\\ca Intriguing...\n\\ca Is this the power of that Star's Key of yours?": {
-    "translation": "\\ca Цікаво...\n\\ca Це сила того твого Ключа Зірки?",
+    "translation": "\\ca Цікаво...\n\\ca Це сила того твого Ключа Зорі?",
     "status": "approved",
     "comment": ""
   },
@@ -21618,7 +21619,7 @@
     "comment": ""
   },
   "\\ca So, maybe we can find a way\n\\ca to use her power to awaken the Dragon-Sealing Sword\n\\ca to its second tier...": {
-    "translation": "\\ca Тож, можливо, ми знайдемо спосіб використати\n\\ca її силу, щоб пробудити Меч Запечатування Дракона\n\\ca до його другого рівня...",
+    "translation": "\\ca Тож, можливо, ми знайдемо спосіб використати\n\\ca її силу, щоб пробудити Драконоборчий Меч\n\\ca до його другого рівня...",
     "status": "approved",
     "comment": ""
   },
@@ -21828,7 +21829,7 @@
     "comment": ""
   },
   "\\ca The Calamity Dragons will surely play a crucial role\n\\ca in helping the Dragon-Sealing Sword to ascend\n\\ca to its second tier.": {
-    "translation": "\\ca Дракони Лиха напевно відіграють вирішальну роль\n\\ca в тому, щоб допомогти Мечу Запечатування Дракона\n\\ca піднестися до його другого рівня.",
+    "translation": "\\ca Дракони Лиха напевне відіграють вирішальну роль,\n\\ca допомагаючи Драконоборчому Мечу\n\\ca піднестися на другий рівень.",
     "status": "approved",
     "comment": ""
   },
@@ -21968,7 +21969,7 @@
     "comment": ""
   },
   "\\ca That would be my counterpart from a parallel world,\n\\ca Mother Morgentiana...correct?": {
-    "translation": "\\ca Це була моя двійниця з паралельного світу,\n\\ca Матір Моргентіана... чи не так?",
+    "translation": "\\ca Це була моя двійниця з паралельного світу,\n\\ca Матір Морґентіана... чи не так?",
     "status": "approved",
     "comment": ""
   },
@@ -21988,7 +21989,7 @@
     "comment": ""
   },
   "\\ca Hmm...\n\\ca Even though you're no Divine Dragon,\n\\ca and without a Dragon-Sealing Sword?": {
-    "translation": "\\ca Гм...\n\\ca Хоча ти й не Божественний Дракон,\n\\ca та ще й без Меча, що запечатує драконів?",
+    "translation": "\\ca Гм...\n\\ca Хоча ти й не Божественний Дракон,\n\\ca та ще й без Драконоборчого Меча?",
     "status": "approved",
     "comment": ""
   },
@@ -21998,12 +21999,12 @@
     "comment": ""
   },
   "\\ca ...It sounds like Mother is using the power of\n\\ca the Dragon-Sealing Sword to cross\n\\ca the barriers of space-time. Am I mistaken?": {
-    "translation": "\\ca ...Схоже, Мати використовує силу\n\\ca Меча, що запечатує дракона, щоб подолати\n\\ca бар'єри простору й часу. Чи я помиляюся?",
+    "translation": "\\ca ...Схоже, Мати використовує силу\n\\ca Драконоборчого Меча, щоб подолати\n\\ca бар'єри простору й часу. Чи я помиляюся?",
     "status": "approved",
     "comment": ""
   },
   "\\ca Well, Mama's Dragon-Sealing Sword is at\n\\ca the second tier, you see♥": {
-    "translation": "\\ca Ну, Мамин меч-запечатка дракона знаходиться на\n\\ca другому рівні, розумієш♥",
+    "translation": "\\ca Ну, Мамин Драконоборчий Меч знаходиться на\n\\ca другому рівні, розумієш♥",
     "status": "approved",
     "comment": ""
   },
@@ -22028,7 +22029,7 @@
     "comment": ""
   },
   "\\ca ...How did her Dragon-Sealing Sword\n\\ca attain the second tier?": {
-    "translation": "\\ca ...Як її Меч, що запечатує драконів,\n\\ca досяг другого рівня?",
+    "translation": "\\ca ...Як її Драконоборчий Меч\n\\ca досяг другого рівня?",
     "status": "approved",
     "comment": ""
   },
@@ -22048,7 +22049,7 @@
     "comment": ""
   },
   "\\ca If we want to, we can let the Dragon-Sealing Sword\n\\ca absorb just a tiny bit of our own power.": {
-    "translation": "\\ca Якщо ми хочемо, ми можемо дозволити Мечу Дракона\n\\ca поглинути лише крихітну частинку нашої власної сили.",
+    "translation": "\\ca Якщо ми хочемо,\n\\ca ми можемо дозволити Драконоборчому Мечу\n\\ca поглинути лише крихітну частинку нашої власної сили.",
     "status": "approved",
     "comment": ""
   },
@@ -22073,7 +22074,7 @@
     "comment": ""
   },
   "\\ca ...Then I take that to mean if you were so inclined,\n\\ca it would be possible for you to share your power with\n\\ca my Dragon-Sealing Sword as well?": {
-    "translation": "\\ca ...Тоді я розумію це так: якби ти мала таке бажання,\n\\ca то могла би поділитися своєю силою і з\n\\ca моїм Мечем, що запечатує драконів?",
+    "translation": "\\ca ...Тоді я розумію це так: якби ти мала таке бажання,\n\\ca то могла би поділитися своєю силою і з\n\\ca моїм Драконоборчим Мечем?",
     "status": "approved",
     "comment": ""
   },
@@ -22148,17 +22149,17 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1423]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Cham's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Чам: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Чам: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1423]\\c[0] power!": {
-    "translation": "\\ca Меч, що запечатує дракона, отримав \\c[2]\\v[1423]\\c[0] сили!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]\\v[1423]\\c[0] сили!",
     "status": "approved",
     "comment": ""
   },
   "\\ca So, the Dragon-Sealing Sword\n\\ca has now accumulated power...!": {
-    "translation": "\\ca Отже, Меч, що запечатує дракона,\n\\ca тепер накопичив силу...!",
+    "translation": "\\ca Отже, Драконоборчий Меч\n\\ca тепер накопичив силу...!",
     "status": "approved",
     "comment": ""
   },
@@ -22203,12 +22204,12 @@
     "comment": ""
   },
   "\\ca We should keep gathering power from Calamity Dragons\n\\ca to get the Dragon-Sealing Sword to its second tier.": {
-    "translation": "\\ca Нам слід продовжувати збирати силу Драконів Лиха,\n\\ca щоб перевести Меч, що запечатує драконів,\n\\ca на другий рівень.",
+    "translation": "\\ca Нам слід продовжувати збирати силу Драконів Лиха,\n\\ca щоб перевести Драконоборчий Меч\n\\ca на другий рівень.",
     "status": "approved",
     "comment": ""
   },
   "\\ca \\c[2]You can now gain a tiny amount of power\n\\ca for the Dragon-Sealing Sword whenever you defeat\n\\ca a Small Calamity!": {
-    "translation": "\\ca \\c[2]Відтепер ти отримуватимеш крихту сили\n\\ca для Меча Запечатування Дракона щоразу,\n\\ca коли перемагаєте Мале Лихо!",
+    "translation": "\\ca \\c[2]Відтепер ти отримуватимеш крихту сили\n\\ca для Драконоборчого Меча щоразу,\n\\ca коли перемагаєш Мале Лихо!",
     "status": "approved",
     "comment": ""
   },
@@ -22298,7 +22299,7 @@
     "comment": ""
   },
   "\\ca Besides, the Dragon-Sealing Sword is a blade\n\\ca meant to slay wicked Divine Dragons.": {
-    "translation": "\\ca До того ж Меч Запечатування Драконів — це клинок,\n\\ca створений, щоб карати нечестивих Божественних Драконів.",
+    "translation": "\\ca До того ж Драконоборчий Меч — це клинок,\n\\ca створений, щоб карати нечестивих Божественних Драконів.",
     "status": "approved",
     "comment": ""
   },
@@ -22353,7 +22354,7 @@
     "comment": ""
   },
   "\"Apparently, it's the power of this Star's Key thing.\"": {
-    "translation": "«Схоже, це сила цього Зоряного Ключа.»",
+    "translation": "«Схоже, це сила цього Ключа Зорі.»",
     "status": "approved",
     "comment": ""
   },
@@ -22423,7 +22424,7 @@
     "comment": ""
   },
   "\\ca Huh...\n\\ca But you're not a Divine Dragon, and you don't have\n\\ca a Dragon-Sealing Sword either, right?": {
-    "translation": "\\ca Га...\n\\ca Але ж ти не Божественний Дракон, та й Меча \n\\ca Запечатування Драконів у тебе теж немає, так?",
+    "translation": "\\ca Га...\n\\ca Але ж ти не Божественний Дракон, та й\n\\ca Драконоборчого Меча в тебе теж немає, так?",
     "status": "approved",
     "comment": ""
   },
@@ -22433,7 +22434,7 @@
     "comment": ""
   },
   "\\ca That's 'cause Mama's Dragon-Sealing Sword\n\\ca is at the second tier!": {
-    "translation": "\\ca Це тому, що Меч Запечатування Драконів нашої Мами\n\\ca вже другого рівня!",
+    "translation": "\\ca Це тому, що Драконоборчий Меч нашої Мами\n\\ca вже другого рівня!",
     "status": "approved",
     "comment": ""
   },
@@ -22463,7 +22464,7 @@
     "comment": ""
   },
   "\\ca See, if we want to,\n\\ca we can let the Dragon-Sealing Sword\n\\ca absorb just a teeny-tiny bit of our power.": {
-    "translation": "\\ca Бачиш, якщо ми самі захочемо,\n\\ca ми можемо дати Мечу Запечатування Драконів\n\\ca поглинути крихітну дрібку нашої сили.",
+    "translation": "\\ca Бачиш, якщо ми самі захочемо,\n\\ca ми можемо дати Драконоборчому Мечу\n\\ca поглинути крихітну дрібку нашої сили.",
     "status": "approved",
     "comment": ""
   },
@@ -22483,7 +22484,7 @@
     "comment": ""
   },
   "\\ca A Dragon-Sealing Sword is a Dragon-Sealing Sword,\n\\ca so...Yeah, we probably could?": {
-    "translation": "\\ca Меч Запечатування Драконів — \n\\ca це Меч Запечатування Драконів,\n\\ca отже...Так, мабуть, могли б?",
+    "translation": "\\ca Драконоборчий Меч — \n\\ca це Драконоборчий Меч,\n\\ca отже...Так, мабуть, могли б?",
     "status": "approved",
     "comment": ""
   },
@@ -22523,7 +22524,7 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1423]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Thunder's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Грім: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Грім: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
@@ -22628,7 +22629,7 @@
     "comment": ""
   },
   "\\ca ...Really...?\n\\ca You're not a Divine Dragon...and you don't have\n\\ca a Dragon-Sealing Sword...right?": {
-    "translation": "\\ca ...Справді...?\n\\ca Ти ж не Божественний Дракон... і в тебе немає\n\\ca Меча Запечатування Дракона... так?",
+    "translation": "\\ca ...Справді...?\n\\ca Ти ж не Божественний Дракон... і в тебе немає\n\\ca Драконоборчого Меча... так?",
     "status": "approved",
     "comment": ""
   },
@@ -22638,7 +22639,7 @@
     "comment": ""
   },
   "\\ca Mama's Dragon-Sealing Sword...\n\\ca is at the second tier...": {
-    "translation": "\\ca Мамин Меч Запечатування Дракона...\n\\ca сягнув другого рівня...",
+    "translation": "\\ca Мамин Драконоборчий Меч...\n\\ca сягнув другого рівня...",
     "status": "approved",
     "comment": ""
   },
@@ -22668,7 +22669,7 @@
     "comment": ""
   },
   "\\ca I-If we want to...\n\\ca we can let the Dragon-Sealing Sword...\n\\ca absorb just a little bit of our power...": {
-    "translation": "\\ca Я-якщо ми захочемо...\n\\ca ми можемо дати Мечу Запечатування Дракона...\n\\ca увібрати лише крихту нашої сили...",
+    "translation": "\\ca Я-якщо ми захочемо...\n\\ca ми можемо дати Драконоборчому Мечу...\n\\ca увібрати лише крихту нашої сили...",
     "status": "approved",
     "comment": ""
   },
@@ -22688,7 +22689,7 @@
     "comment": ""
   },
   "\\ca ...W-Well, they're both Dragon-Sealing Swords,\n\\ca so...I guess so...?": {
-    "translation": "\\ca ...Н-ну, вони обидва Мечі Запечатування Дракона,\n\\ca тож... гадаю, що так...?",
+    "translation": "\\ca ...Н-ну, вони обидва Драконоборчі Мечі,\n\\ca тож... гадаю, що так...?",
     "status": "approved",
     "comment": ""
   },
@@ -22723,7 +22724,7 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1423]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Melty's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Мелті: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Мелті: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
@@ -22843,7 +22844,7 @@
     "comment": ""
   },
   "\\ca ...So what happens when your Dragon-Sealing Sword\n\\ca reaches the second tier?": {
-    "translation": "\\ca ...І що станеться, коли твій Меч Запечатування Драконів\n\\ca сягне другого рівня?",
+    "translation": "\\ca ...І що станеться, коли твій Драконоборчий Меч\n\\ca сягне другого рівня?",
     "status": "approved",
     "comment": ""
   },
@@ -22948,7 +22949,7 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1423]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Noir's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Нуар: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Нуар: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
@@ -22973,7 +22974,7 @@
     "comment": ""
   },
   "\\ca ...It felt like Noir opened up to us,\n\\ca if only just a little.": {
-    "translation": "\\ca ...Здавалося, ніби Нуар відкрився нам —\n\\ca нехай і зовсім трохи.",
+    "translation": "\\ca ...Здавалося, ніби Нуар відкрилась нам —\n\\ca нехай і зовсім трохи.",
     "status": "approved",
     "comment": ""
   },
@@ -23028,7 +23029,7 @@
     "comment": ""
   },
   "\"With the Star's Key, there might be a way around that.\"": {
-    "translation": "«Із Зоряним Ключем це, здається, можна обійти.»",
+    "translation": "«Із Ключем Зорі це, здається, можна обійти.»",
     "status": "approved",
     "comment": ""
   },
@@ -23053,7 +23054,7 @@
     "comment": ""
   },
   "\\ca ...So, let's say your Dragon-Sealing Sword\n\\ca reaches the second tier.\n\\ca Then what?": {
-    "translation": "\\ca ...Отже, припустімо, твій Меч, що запечатує драконів,\n\\ca сягає другого рівня.\n\\ca Що тоді?",
+    "translation": "\\ca ...Отже, припустімо, твій Драконоборчий Меч\n\\ca сягає другого рівня.\n\\ca Що тоді?",
     "status": "approved",
     "comment": ""
   },
@@ -23073,7 +23074,7 @@
     "comment": ""
   },
   "\\ca We're born with the Star's Blessing...\n\\ca so we're Guardians of the Stars until the day we die.": {
-    "translation": "\\ca Ми народжуємося з благословенням зірок...\n\\ca тож ми — охоронці зірок до самої смерті.",
+    "translation": "\\ca Ми народжуємося з Благословенням Зорі...\n\\ca тож ми — Охоронці Зірок до самої смерті.",
     "status": "approved",
     "comment": ""
   },
@@ -23123,7 +23124,7 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1423]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Labryn's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Лабрин: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Лабрин: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
@@ -23223,7 +23224,7 @@
     "comment": ""
   },
   "\\ca ...You seem to be trying to raise\n\\ca your Dragon-Sealing Sword to its second tier...\n\\ca but what will you do after that?": {
-    "translation": "\\ca ...Схоже, ти намагаєшся підняти\n\\ca свій Меч Запечатування Дракона до другого рангу...\n\\ca але що ти робитимеш після цього?",
+    "translation": "\\ca ...Схоже, ти намагаєшся підняти\n\\ca свій Драконоборчий Меч до другого рангу...\n\\ca але що ти робитимеш після цього?",
     "status": "approved",
     "comment": ""
   },
@@ -23243,7 +23244,7 @@
     "comment": ""
   },
   "\\ca We are born with the Star's Blessing...\n\\ca As such, we are Guardians of the Stars\n\\ca until the day we die.": {
-    "translation": "\\ca Ми народжуємося з Благословенням Зірки...\n\\ca І через це ми є Вартовими Зірок\n\\ca до самого дня нашої смерті.",
+    "translation": "\\ca Ми народжуємося з Благословенням Зорі...\n\\ca І через це ми є Вартовими Зірок\n\\ca до самого дня нашої смерті.",
     "status": "approved",
     "comment": ""
   },
@@ -23298,7 +23299,7 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1423]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Fracta's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Фракти: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Фракти: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
@@ -23408,7 +23409,7 @@
     "comment": ""
   },
   "\\ca I repeat myself, but we wish\n\\ca for you to share your power with\n\\ca the Dragon-Sealing Sword.": {
-    "translation": "\\ca Я повторюся, але ми прагнемо,\n\\ca щоб ти поділилася своєю силою\n\\ca з Мечем Запечатування Драконів.",
+    "translation": "\\ca Я повторюся, але ми прагнемо,\n\\ca щоб ти поділилася своєю силою\n\\ca з Драконоборчим Мечем.",
     "status": "approved",
     "comment": ""
   },
@@ -23473,7 +23474,7 @@
     "comment": ""
   },
   "\\ca Then, all the more reason to try.\n\\ca \\n[2] holds the Star's Key.\n\\ca Why not take a gamble?": {
-    "translation": "\\ca Тоді це тим паче привід спробувати.\n\\ca У \\n[2] є Ключ Зірки.\n\\ca Чому б не ризикнути?",
+    "translation": "\\ca Тоді це тим паче привід спробувати.\n\\ca У \\n[2] є Ключ Зорі.\n\\ca Чому б не ризикнути?",
     "status": "approved",
     "comment": ""
   },
@@ -23528,12 +23529,12 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1423]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Moon's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Мун: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Мун: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Star's Key, you said...?\n\\ca You're a rare case, with a rare power...\n\\ca I just thought this might be interesting...": {
-    "translation": "\\ca Зоряний ключ, кажеш?..\n\\ca Ти рідкісний випадок із рідкісною силою...\n\\ca Я просто подумала, що це може бути цікаво...",
+    "translation": "\\ca Ключ Зорі, кажеш?..\n\\ca Ти рідкісний випадок із рідкісною силою...\n\\ca Я просто подумала, що це може бути цікаво...",
     "status": "approved",
     "comment": ""
   },
@@ -23708,12 +23709,12 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1423]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Gemina's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Джеміни: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Джеміни: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca I'm simply taking a gamble on\n\\ca the power of this Star's Key of yours.": {
-    "translation": "\\ca Я просто роблю ставку\n\\ca на силу цього твого Зоряного ключа.",
+    "translation": "\\ca Я просто роблю ставку\n\\ca на силу цього твого Ключа Зорі.",
     "status": "approved",
     "comment": ""
   },
@@ -23883,12 +23884,12 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1423]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Dorothy's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Дороті: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]\\v[1423]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Дороті: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca Hehe...I simply felt like giving a little water\n\\ca to this power you call the Star's Key.": {
-    "translation": "\\ca Хе-хе... Мені просто схотілося плеснути трохи водички\n\\ca на цю силу, яку ви кличете Ключем Зірки.",
+    "translation": "\\ca Хе-хе... Мені просто схотілося плеснути трохи водички\n\\ca на цю силу, яку ви кличете Ключем Зорі.",
     "status": "approved",
     "comment": ""
   },
@@ -23973,7 +23974,7 @@
     "comment": ""
   },
   "\\ca I can feel power brimming\n\\ca within the Dragon-Sealing Sword...": {
-    "translation": "\\ca Я відчуваю, що ця сила б'є через край\n\\ca у Мечі запечатування драконів...",
+    "translation": "\\ca Я відчуваю, як Драконоборчий Меч\n\\ca переповнює сила...",
     "status": "approved",
     "comment": ""
   },
@@ -23993,12 +23994,12 @@
     "comment": ""
   },
   "\\ca \\c[2]Morgentiana's Dragon-Sealing Sword\n\\ca is ready to ascend to its second tier!": {
-    "translation": "\\ca \\c[2]Меч запечатування дракона Моргенціани\n\\ca готовий перейти на другий рівень!",
+    "translation": "\\ca \\c[2]Драконоборчий Меч Морґенціани\n\\ca готовий перейти на другий рівень!",
     "status": "approved",
     "comment": ""
   },
   "\\ca \\c[2]However,\n\\ca it is possible to continue to accumulate power\n\\ca in the Dragon-Sealing Sword.": {
-    "translation": "\\ca \\c[2]Однак,\n\\ca ви можете й далі накопичувати силу\n\\ca в Мечі запечатування дракона.",
+    "translation": "\\ca \\c[2]Однак,\n\\ca ви можете й далі накопичувати силу\n\\ca Драконоборчого Меча.",
     "status": "approved",
     "comment": ""
   },
@@ -24008,7 +24009,7 @@
     "comment": ""
   },
   "\\ca \\c[2]\"Awaken the Dragon-Sealing Sword,\n\\ca then head to the peak of Dragon Mountain\"...": {
-    "translation": "\\ca \\c[2]«Пробуди Меч запечатування драконів,\n\\ca і прямуй до піка Драконячої гори»",
+    "translation": "\\ca \\c[2]«Пробуди Драконоборчий Меч,\n\\ca і прямуй до піка Драконячої гори»",
     "status": "approved",
     "comment": ""
   },
@@ -24143,7 +24144,7 @@
     "comment": ""
   },
   "\\ca we too were born from the earth as Divine Dragons,\n\\ca and thus the Star's Blessing is innate to us as well.": {
-    "translation": "\\ca Ми теж народилися із землі як Божественні Дракони,\n\\ca і тому Благословення Зірки так само є нам притаманним.",
+    "translation": "\\ca Ми теж народилися із землі як Божественні Дракони,\n\\ca і тому Благословення Зорі так само є нам притаманним.",
     "status": "approved",
     "comment": ""
   },
@@ -24313,7 +24314,7 @@
     "comment": ""
   },
   "\\ca I'm Melty...a Calamity Dragon...": {
-    "translation": "\\ca Я Мелті... Дракон лиха...",
+    "translation": "\\ca Я Мелті... Дракон Лиха...",
     "status": "approved",
     "comment": ""
   },
@@ -24588,17 +24589,17 @@
     "comment": ""
   },
   "\\c[6] \\i[387]Morgentiana Affection Event I \n\\c[1] Occurs on event-free weekends when the following conditions are met: \n\\c[1] “Affection\\c[8]♥\\c[1]3 or higher” \n\\c[1] “\\i[224]\\c[20]HP\\c[1] 20000 or higher and all other stats 2000 or higher”": {
-    "translation": "\\c[6] \\i[387]Подія прихильності Моргентіани I\n\\c[1] Відбувається у вихідні, вільні від інших подій, за дотримання таких умов:\n\\c[1] «Прихильність\\c[8]♥\\c[1]3 або вище»\n\\c[1] «\\i[224]\\c[20]HP\\c[1] 20 000 або вище, а всі інші характеристики — 2000 або вище»",
+    "translation": "\\c[6] \\i[387]Подія прихильності Морґентіани I\n\\c[1] Відбувається у вихідні, вільні від інших подій, за дотримання таких умов:\n\\c[1] «Прихильність\\c[8]♥\\c[1]3 або вище»\n\\c[1] «\\i[224]\\c[20]HP\\c[1] 20 000 або вище, а всі інші характеристики — 2000 або вище»",
     "status": "approved",
     "comment": ""
   },
   "\\c[6] \\i[387]Morgentiana Affection Event II \n\\c[1] Occurs on event-free weekends when the following conditions are met: \n\\c[1] “Affection\\c[8]♥\\c[1]4 or higher” \n\\c[1] “\\i[224]\\c[20]HP\\c[1] 30000 or higher and all other stats 3000 or higher” \n\\c[1] “At least 2 weeks have passed since the previous event”": {
-    "translation": "\\c[6] \\i[387]Подія прихильності Моргентіани II\n\\c[1] Відбувається у вихідні, вільні від інших подій, за дотримання таких умов:\n\\c[1] «Прихильність\\c[8]♥\\c[1]4 або вище»\n\\c[1] «\\i[224]\\c[20]HP\\c[1] 30 000 або вище, а всі інші характеристики — 3000 або вище»\n\\c[1] «Минуло щонайменше 2 тижні після попередньої події»",
+    "translation": "\\c[6] \\i[387]Подія прихильності Морґентіани II\n\\c[1] Відбувається у вихідні, вільні від інших подій, за дотримання таких умов:\n\\c[1] «Прихильність\\c[8]♥\\c[1]4 або вище»\n\\c[1] «\\i[224]\\c[20]HP\\c[1] 30 000 або вище, а всі інші характеристики — 3000 або вище»\n\\c[1] «Минуло щонайменше 2 тижні після попередньої події»",
     "status": "approved",
     "comment": ""
   },
   "\\c[6] \\i[387]Morgentiana Affection Event III \n\\c[1] Occurs on event-free weekends when the following conditions are met: \n\\c[1] “Affection\\c[8]♥\\c[1]5 or higher” \n\\c[1] “\\i[224]\\c[20]HP\\c[1] 40000 or higher and all other stats 4000 or higher” \n\\c[1] “At least 2 weeks have passed since the previous event”": {
-    "translation": "\\c[6] \\i[387]Подія прихильності Моргентіани III\n\\c[1] Відбувається у вихідні, вільні від інших подій, за дотримання таких умов:\n\\c[1] «Прихильність\\c[8]♥\\c[1] 5 або вище»\n\\c[1] «\\i[224]\\c[20]HP\\c[1] 40 000 або вище, а всі інші характеристики — 4000 або вище»\n\\c[1] «Минуло щонайменше 2 тижні з моменту попередньої події»",
+    "translation": "\\c[6] \\i[387]Подія прихильності Морґентіани III\n\\c[1] Відбувається у вихідні, вільні від інших подій, за дотримання таких умов:\n\\c[1] «Прихильність\\c[8]♥\\c[1] 5 або вище»\n\\c[1] «\\i[224]\\c[20]HP\\c[1] 40 000 або вище, а всі інші характеристики — 4000 або вище»\n\\c[1] «Минуло щонайменше 2 тижні з моменту попередньої події»",
     "status": "approved",
     "comment": ""
   },
@@ -24758,7 +24759,7 @@
     "comment": ""
   },
   "\\ca Sufficient power has already been accumulated\n\\ca in the Dragon-Sealing Sword.": {
-    "translation": "\\ca У Мечі, що запечатує дракона,\n\\ca вже накопичено достатньо сили.",
+    "translation": "\\ca У Драконоборчому Мечі\n\\ca вже накопичено достатньо сили.",
     "status": "approved",
     "comment": ""
   },
@@ -24843,7 +24844,7 @@
     "comment": ""
   },
   "\\ca Growly...let's go...\n\\ca Time to take down the Divine Dragon...together...": {
-    "translation": "\\ca Ґроулі... ходімо...\n\\ca Час здолати Божественного Дракона... разом...",
+    "translation": "\\ca Гроулі... ходімо...\n\\ca Час здолати Божественного Дракона... разом...",
     "status": "approved",
     "comment": ""
   },
@@ -24898,12 +24899,12 @@
     "comment": ""
   },
   "\\ca Calamity Dragon... I do not know you, but...\n\\ca I suppose you too are giving your power\n\\ca to Mother's Dragon-Sealing Sword.": {
-    "translation": "\\ca Драконе Лиха... Я не знаю тебе, але...\n\\ca здається, ти теж віддаєш свою силу\n\\ca Маминому Мечу Запечатування Дракона.",
+    "translation": "\\ca Драконе Лиха... Я не знаю тебе, але...\n\\ca здається, ти теж віддаєш свою силу\n\\ca Маминому Драконоборчому Мечу.",
     "status": "approved",
     "comment": ""
   },
   "\\ca You... Calamity Dragon Noir...\n\\ca I suppose you too are giving your power\n\\ca to Mother's Dragon-Sealing Sword.": {
-    "translation": "\\ca Ти... Драконе Лиха Нуар...\n\\ca Здається, ти теж віддаєш свою силу\n\\ca Маминому Мечу Запечатування Дракона.",
+    "translation": "\\ca Ти... Драконе Лиха Нуар...\n\\ca Здається, ти теж віддаєш свою силу\n\\ca Маминому Драконоборчому Мечу.",
     "status": "approved",
     "comment": ""
   },
@@ -24953,7 +24954,7 @@
     "comment": ""
   },
   "\\ca I know this is kinda sudden,\n\\ca but think you could share some of your\n\\ca power with our Dragon-Sealing Sword?!": {
-    "translation": "\\ca Знаю, це дещо раптово,\n\\ca але чи могла б ти поділитися частиною своєї\n\\ca сили з нашим Мечем, що запечатує драконів?!",
+    "translation": "\\ca Знаю, це дещо раптово,\n\\ca але чи могла б ти поділитися частиною своєї\n\\ca сили з нашим Драконоборчим Мечем?!",
     "status": "approved",
     "comment": ""
   },
@@ -24963,7 +24964,7 @@
     "comment": ""
   },
   "\\ca If you need that power so badly, then why don't you\n\\ca share your own with the Dragon-Sealing Sword?\n\\ca You're a Divine Dragon too, you know.": {
-    "translation": "\\ca Якщо тобі так відчайдушно потрібна ця сила, чому б не\n\\ca поділитися власною з Мечем запечатування драконів?\n\\ca Ти ж теж Божественний Дракон, хіба забув?",
+    "translation": "\\ca Якщо тобі так відчайдушно потрібна ця сила, чому б не\n\\ca поділитися власною з Драконоборчим Мечем?\n\\ca Ти ж теж Божественний Дракон, хіба забула?",
     "status": "approved",
     "comment": ""
   },
@@ -25003,12 +25004,12 @@
     "comment": ""
   },
   "\\ca The Star's Key possessed by \\n[2]\n\\ca has the power to halt that ability, you see.": {
-    "translation": "\\ca Ключ Зірки, яким володіє \\n[2],\n\\ca має силу зупинити цю здатність, розумієш.",
+    "translation": "\\ca Ключ Зорі, яким володіє \\n[2],\n\\ca має силу зупинити цю здатність, розумієш.",
     "status": "approved",
     "comment": ""
   },
   "\\ca ...Now do as we ask and share your power\n\\ca with the Dragon-Sealing Sword.": {
-    "translation": "\\ca ...А тепер зроби так, як ми просимо,\n\\ca і поділися своєю силою\n\\ca із Мечем, що запечатує дракона.",
+    "translation": "\\ca ...А тепер зроби так, як ми просимо,\n\\ca і поділися своєю силою\n\\ca із Драконоборчим Мечем.",
     "status": "approved",
     "comment": ""
   },
@@ -25093,7 +25094,7 @@
     "comment": ""
   },
   "\\ca You... Calamity Dragon Labryn...\n\\ca I suppose you too are giving your power\n\\ca to Mother's Dragon-Sealing Sword.": {
-    "translation": "\\ca Ти... Дракон лиха Лабрин...\n\\ca Я припускаю, що ти теж віддаєш свою силу\n\\ca до Меча Запечатування Драконів матері.",
+    "translation": "\\ca Ти... Дракон Лиха Лабрин...\n\\ca Я припускаю, що ти теж віддаєш свою силу\n\\ca до Драконоборчого Меча Матері.",
     "status": "approved",
     "comment": ""
   },
@@ -25138,7 +25139,7 @@
     "comment": ""
   },
   "\\ca You're a Divine Dragon too,\n\\ca so why don't you just share your own power\n\\ca with the Dragon-Sealing Sword...?!": {
-    "translation": "\\ca Ти теж Божественний Дракон,\n\\ca тож чому б тобі просто не поділитися власною силою\n\\ca з Мечем, що запечатує драконів...?!",
+    "translation": "\\ca Ти теж Божественний Дракон,\n\\ca тож чому б тобі просто не поділитися власною силою\n\\ca з Драконоборчим Мечем...?!",
     "status": "approved",
     "comment": ""
   },
@@ -25198,7 +25199,7 @@
     "comment": ""
   },
   "\\ca You... Calamity Dragon Fracta...\n\\ca I suppose you too are giving your power\n\\ca to Mother's Dragon-Sealing Sword.": {
-    "translation": "\\ca Ти... Дракон Лиха Фракта...\n\\ca Здається, ти теж віддаєш свою силу\n\\ca Мечу Запечатування Дракона Матері.",
+    "translation": "\\ca Ти... Дракон Лиха Фракта...\n\\ca Здається, ти теж віддаєш свою силу\n\\ca Драконоборчому Мечу Матері.",
     "status": "approved",
     "comment": ""
   },
@@ -25243,7 +25244,7 @@
     "comment": ""
   },
   "\\ca Since you are a Divine Dragon yourself,\n\\ca it would be far more logical for you to share\n\\ca your own power with the Dragon-Sealing Sword!": {
-    "translation": "\\ca Оскільки ти сама — Божественний Дракон,\n\\ca було б значно логічніше поділитися\n\\ca власною силою з Мечем, що запечатує драконів!",
+    "translation": "\\ca Оскільки ти сама — Божественний Дракон,\n\\ca було б значно логічніше поділитися\n\\ca власною силою з Драконоборчим Мечем!",
     "status": "approved",
     "comment": ""
   },
@@ -25453,7 +25454,7 @@
     "comment": ""
   },
   "\\ca ...We ask that you share your power\n\\ca with the Dragon-Sealing Sword. Comply and\n\\ca we shall consider releasing you immediately.": {
-    "translation": "\\ca ...Ми просимо тебе поділитися своєю силою\n\\ca із Мечем, що запечатує дракона. Погоджуйся, і\n\\ca ми одразу ж обміркуємо твоє звільнення.",
+    "translation": "\\ca ...Ми просимо тебе поділитися своєю силою\n\\ca із Драконоборчим Мечем. Погоджуйся, і\n\\ca ми одразу ж обміркуємо твоє звільнення.",
     "status": "approved",
     "comment": ""
   },
@@ -25788,12 +25789,12 @@
     "comment": ""
   },
   "\\ca Which means by Week 3 of Month 3, we must have\n\\ca the Dragon-Sealing Sword at its second tier\n\\ca and head for Dragon Mountain.": {
-    "translation": "\\ca А це означає, що до 3-го тижня 3-го місяця ми повинні\n\\ca покращити Меч Запечатування Драконів до другого рівня\n\\ca і вирушити до Драконячої Гори.",
+    "translation": "\\ca А це означає, що до 3-го тижня 3-го місяця ми повинні\n\\ca покращити Драконоборчий Меч до другого рівня\n\\ca і вирушити до Драконячої Гори.",
     "status": "approved",
     "comment": ""
   },
   "\\ca We'll be all right.\n\\ca We have already accumulated sufficient power\n\\ca in the Dragon-Sealing Sword.": {
-    "translation": "\\ca Ми впораємося.\n\\ca Ми вже накопичили достатньо сили\n\\ca в Мечі Печаті Дракона.",
+    "translation": "\\ca Ми впораємося.\n\\ca Ми вже накопичили достатньо сили\n\\ca в Драконоборчому Мечі.",
     "status": "approved",
     "comment": ""
   },
@@ -25978,7 +25979,7 @@
     "comment": ""
   },
   "\\ca With the second tier of my Dragon-Sealing Sword\n\\ca and your Star's Key...": {
-    "translation": "\\ca З другим рівнем мого Меча Печаті Дракона\n\\ca та твоїм Ключем Зорі...",
+    "translation": "\\ca З другим рівнем мого Драконоборчого Меча\n\\ca та твоїм Ключем Зорі...",
     "status": "approved",
     "comment": ""
   },
@@ -25988,7 +25989,7 @@
     "comment": ""
   },
   "\\ca To evolve the Dragon-Sealing Sword to its second tier,\n\\ca we must continue gathering power from the Calamity\n\\ca Dragons and then head towards Dragon Mountain.": {
-    "translation": "\\ca Щоб покращити Меч Печаті Дракона до другого рівня,\n\\ca нам потрібно продовжувати накопичувати силу Драконів\n\\ca Лиха, а потім вирушити до Драконячої гори.",
+    "translation": "\\ca Щоб покращити Драконоборчий Меч до другого рівня,\n\\ca нам потрібно продовжувати накопичувати силу Драконів\n\\ca Лиха, а потім вирушити до Драконячої гори.",
     "status": "approved",
     "comment": ""
   },
@@ -26118,12 +26119,12 @@
     "comment": ""
   },
   "\\ca \\n[2], I shall unlock\n\\ca the second tier of the Dragon-Sealing Sword here.\n\\ca No objections, I trust?": {
-    "translation": "\\ca \\n[2], саме тут я відкрию\n\\ca другий ступінь Меча Запечатування Дракона.\n\\ca Заперечень немає, сподіваюся?",
+    "translation": "\\ca \\n[2], саме тут я відкрию\n\\ca другий ступінь Драконоборчого Меча.\n\\ca Заперечень немає, сподіваюся?",
     "status": "approved",
     "comment": ""
   },
   "\\ca Morgentiana carefully removed\n\\ca the cloth wrapped around\n\\ca the Dragon-Sealing Sword...": {
-    "translation": "\\ca Морґентіана обережно зняла\n\\ca полотно, яким було обмотано\n\\ca Меч запечатування драконів...",
+    "translation": "\\ca Морґентіана обережно зняла\n\\ca полотно, яким було обмотано\n\\ca Драконоборчий Меч...",
     "status": "approved",
     "comment": ""
   },
@@ -26173,7 +26174,7 @@
     "comment": ""
   },
   "\\ca Without the power of the Dragon-Sealing Sword's\n\\ca second tier and the proximity of my gravestone,\n\\ca I wouldn't even be able to speak with you.": {
-    "translation": "\\ca Без сили другої печаті Меча запечатування драконів\n\\ca та без близькості до мого надгробка\n\\ca я навіть не змогла б заговорити з вами.",
+    "translation": "\\ca Без сили другої печаті Драконоборчого Меча\n\\ca та без близькості до мого надгробка\n\\ca я навіть не змогла б заговорити з вами.",
     "status": "approved",
     "comment": ""
   },
@@ -26228,12 +26229,12 @@
     "comment": ""
   },
   "\\ca the Star's Blessing must be severed.\n\\ca I am here to teach you how it can be done.": {
-    "translation": "\\ca Благословення Зірки має бути розірване.\n\\ca І я тут, аби навчити вас, як це зробити.",
+    "translation": "\\ca Благословення Зорі має бути розірване.\n\\ca І я тут, аби навчити вас, як це зробити.",
     "status": "approved",
     "comment": ""
   },
   "\\ca Sever...the Star's Blessing...?": {
-    "translation": "\\ca Розірвати... Благословення Зірки...?",
+    "translation": "\\ca Розірвати... Благословення Зорі...?",
     "status": "approved",
     "comment": ""
   },
@@ -26248,17 +26249,17 @@
     "comment": ""
   },
   "\\ca she was born with the Star's Blessing.": {
-    "translation": "\\ca вона народилася з Благословенням Зірки.",
+    "translation": "\\ca вона народилася з Благословенням Зорі.",
     "status": "approved",
     "comment": ""
   },
   "\\ca Are you saying all of her power as the Divine Dragon\n\\ca comes from the Star's Blessing...?": {
-    "translation": "\\ca Хочете сказати, вся її сила Божественного Дракона\n\\ca походить від Благословення Зірки...?",
+    "translation": "\\ca Хочете сказати, вся її сила Божественного Дракона\n\\ca походить від Благословення Зорі...?",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Star's Blessing is the power that allows\n\\ca the Divine Dragon to be the Guardian of the Stars,\n\\ca but at the same time...": {
-    "translation": "\\ca Благословення Зірки — це сила, що робить\n\\ca Божественного Дракона Вартовим Зірок,\n\\ca але водночас...",
+    "translation": "\\ca Благословення Зорі — це сила, що робить\n\\ca Божественного Дракона Вартовим Зірок,\n\\ca але водночас...",
     "status": "approved",
     "comment": ""
   },
@@ -26283,7 +26284,7 @@
     "comment": ""
   },
   "\\ca But...the Dragon-Sealing Sword's second tier can...\n\\ca sever the Star's Blessing?": {
-    "translation": "\\ca Але ж... \n\\ca другий рівень Меча Запечатування Драконів здатен...\n\\ca розірвати Благословення Зірки?",
+    "translation": "\\ca Але ж... \n\\ca другий рівень Драконоборчого Меча здатен...\n\\ca розірвати Благословення Зорі?",
     "status": "approved",
     "comment": ""
   },
@@ -26308,7 +26309,7 @@
     "comment": ""
   },
   "\\ca By using the Star's Key\n\\ca when the Dragon-Sealing Sword\n\\ca has reached its second tier...": {
-    "translation": "\\ca Якщо застосувати Ключ Зірки,\n\\ca коли Меч Запечатування Драконів\n\\ca досягне другого рівня...",
+    "translation": "\\ca Якщо застосувати Ключ Зорі,\n\\ca коли Драконоборчий Меч\n\\ca досягне другого рівня...",
     "status": "approved",
     "comment": ""
   },
@@ -26338,7 +26339,7 @@
     "comment": ""
   },
   "\\ca The third tier of the Dragon-Sealing Sword\n\\ca can sever the Star's Blessing from the Divine Dragon.": {
-    "translation": "\\ca Третій рівень Меча Запечатування Драконів\n\\ca здатен розірвати Благословення Зірки\n\\ca від Божественного Дракона.",
+    "translation": "\\ca Третій рівень Драконоборчого Меча\n\\ca здатен розірвати Благословення Зорі\n\\ca від Божественного Дракона.",
     "status": "approved",
     "comment": ""
   },
@@ -26408,12 +26409,12 @@
     "comment": ""
   },
   "\\ca If you so desire it, at that time we can sever\n\\ca the Star's Blessing using the power\n\\ca of the Dragon-Sealing Sword's third tier.": {
-    "translation": "\\ca Якщо ти забажаєш цього, тоді ми зможемо відсікти\n\\ca Благословення Зірки силою\n\\ca третього рівня Меча Запечатування Драконів.",
+    "translation": "\\ca Якщо ти забажаєш цього, тоді ми зможемо відсікти\n\\ca Благословення Зорі силою\n\\ca третього рівня Драконоборчого Меча.",
     "status": "approved",
     "comment": ""
   },
   "\\ca \\c[2]Morgentiana's Dragon-Sealing Sword\n\\ca is ready to ascend to its third tier.": {
-    "translation": "\\ca \\c[2]Меч Запечатування Драконів Морґентіани\n\\ca готовий піднестися до свого третього рівня.",
+    "translation": "\\ca \\c[2]Драконоборчий Меч Морґентіани\n\\ca готовий піднестися до свого третього рівня.",
     "status": "approved",
     "comment": ""
   },
@@ -26458,7 +26459,7 @@
     "comment": ""
   },
   "\"That's where the Star's Key comes in, right?\"": {
-    "translation": "«І саме тут нам знадобиться Ключ Зірки, так?»",
+    "translation": "«І саме тут нам знадобиться Ключ Зорі, так?»",
     "status": "approved",
     "comment": ""
   },
@@ -26513,7 +26514,7 @@
     "comment": ""
   },
   "\\ca I was given secret orders to strike Kurya down\n\\ca with the Dragon-Sealing Sword.": {
-    "translation": "\\ca ...я отримала таємний наказ вразити Курію\n\\ca Мечем Запечатування Драконів",
+    "translation": "\\ca ...я отримала таємний наказ вразити Курію\n\\ca Драконоборчим Мечем.",
     "status": "approved",
     "comment": ""
   },
@@ -26548,7 +26549,7 @@
     "comment": ""
   },
   "\\ca my Dragon-Sealing Sword evolved to its second tier.": {
-    "translation": "\\ca мій Меч Запечатування Драконів перейшов на другий рівень.",
+    "translation": "\\ca мій Драконоборчий Меч перейшов на другий рівень.",
     "status": "approved",
     "comment": ""
   },
@@ -26563,7 +26564,7 @@
     "comment": ""
   },
   "\\ca I wielded my Dragon-Sealing Sword not to protect\n\\ca the world, but to protect my child.": {
-    "translation": "\\ca Мій Меч Печаті Дракона разив не задля\n\\ca порятунку світу, а лише щоб уберегти моє дитя.",
+    "translation": "\\ca Мій Драконоборчий Меч разив не задля\n\\ca порятунку світу, а лише щоб уберегти моє дитя.",
     "status": "approved",
     "comment": ""
   },
@@ -26583,7 +26584,7 @@
     "comment": ""
   },
   "\\ca However...if the choice I faced was forced upon you...\n\\ca you would surely do the same, Morgentiana.\n\\ca As would you, \\n[2].": {
-    "translation": "\\ca Утім... якби перед таким вибором опинилася ти...\n\\ca ти напевно вчинила б так само, Моргентіано.\n\\ca Як і ти, \\n[2].",
+    "translation": "\\ca Утім... якби перед таким вибором опинилася ти...\n\\ca ти напевно вчинила б так само, Морґентіано.\n\\ca Як і ти, \\n[2].",
     "status": "approved",
     "comment": ""
   },
@@ -26663,7 +26664,7 @@
     "comment": ""
   },
   "\\ca A Calamity Dragon wielding\n\\ca the Dragon-Sealing Sword...?!": {
-    "translation": "\\ca Дракон Катастрофи тримає\n\\ca Меч Печаті Дракона...?!",
+    "translation": "\\ca Дракон Лиха тримає\n\\ca Драконоборчий Меч...?!",
     "status": "approved",
     "comment": ""
   },
@@ -26723,7 +26724,7 @@
     "comment": ""
   },
   "\\ca There should be no being in existence stronger than\n\\ca Kurya wielding the Dragon-Sealing Sword...": {
-    "translation": "\\ca Не має існувати істоти, сильнішої за\n\\ca Курію, що володіє Мечем Запечатування Дракона...",
+    "translation": "\\ca Не має існувати істоти, сильнішої за\n\\ca Курію, що володіє Драконоборчим Мечем...",
     "status": "approved",
     "comment": ""
   },
@@ -27123,7 +27124,7 @@
     "comment": ""
   },
   "\\ca Within this Dragon-Sealing Sword lies the power\n\\ca of the first Divine Dragon I ever defeated,": {
-    "translation": "\\ca У цьому Мечі криється сила\n\\ca першого Божественного Дракона, якого я здолала,",
+    "translation": "\\ca У цьому Драконоборчому Мечі криється сила\n\\ca першого Божественного Дракона, якого я здолала,",
     "status": "approved",
     "comment": ""
   },
@@ -27278,12 +27279,12 @@
     "comment": ""
   },
   "\\ca In fact, I wish you would not speak so suddenly\n\\ca from inside the Dragon-Sealing Sword!": {
-    "translation": "\\ca І взагалі, я була б вдячна, якби ви не озивалися так зненацька\n\\ca прямісінько з Меча Запечатування Дракона!",
+    "translation": "\\ca І взагалі, я була б вдячна, якби ви не озивалися так зненацька\n\\ca прямісінько з Драконоборчого Меча!",
     "status": "approved",
     "comment": ""
   },
   "\\ca But I simply can't seem to disappear like I used to.\n\\ca Perhaps it's because the Dragon-Sealing Sword reached its third tier?": {
-    "translation": "\\ca Але ж я тепер не можу просто зникнути, як раніше.\n\\ca Може, це тому, що Меч Запечатування Дракона досяг третього рівня?",
+    "translation": "\\ca Але ж я тепер не можу просто зникнути, як раніше.\n\\ca Може, це тому, що Драконоборчий Меч досяг третього рівня?",
     "status": "approved",
     "comment": ""
   },
@@ -27448,7 +27449,7 @@
     "comment": ""
   },
   "\\ca but perhaps also because, having lost the Star's Blessing\n\\ca and her status as a chosen entity,": {
-    "translation": "\\ca та, напевно, ще й тому, що втративши Благословення Зірок\n\\ca і статус обраної істоти,",
+    "translation": "\\ca та, напевно, ще й тому, що втративши Благословення Зорі\n\\ca і статус обраної істоти,",
     "status": "approved",
     "comment": ""
   },
@@ -30098,7 +30099,7 @@
     "comment": ""
   },
   "\\ca We must head once more to the peak\n\\ca of Dragon Mountain... and there awaken\n\\ca the Dragon-Sealing Sword's third tier.": {
-    "translation": "\\ca Ми мусимо знову вирушити на вершину\n\\ca Драконячої гори... і там пробудити\n\\ca третій рівень Меча запечатування драконів.",
+    "translation": "\\ca Ми мусимо знову вирушити на вершину\n\\ca Драконячої гори... і там пробудити\n\\ca третій рівень Драконоборчог Меча.",
     "status": "approved",
     "comment": ""
   },
@@ -30208,7 +30209,7 @@
     "comment": ""
   },
   "\\ca I instructed them to create the Dragon-Sealing Sword\n\\ca out of my bones once I had passed away...": {
-    "translation": "\\ca Я звеліла їм викувати Меч Запечатування Драконів\n\\ca з моїх кісток, коли відійду у вічність...",
+    "translation": "\\ca Я звеліла їм викувати Драконоборчий Меч\n\\ca з моїх кісток, коли відійду у вічність...",
     "status": "approved",
     "comment": ""
   },
@@ -30268,7 +30269,7 @@
     "comment": ""
   },
   "\\ca I, wielder of the Dragon-Sealing Sword,\n\\ca am with you, \\n[2].\n\\ca Let us carve open a new era.": {
-    "translation": "\\ca Я, носій Меча Запечатування Драконів,\n\\ca стою пліч-о-пліч із тобою, \\n[2].\n\\ca Розсічімо ж шлях до нової ери.",
+    "translation": "\\ca Я, носій Драконоборчого Меча,\n\\ca стою пліч-о-пліч із тобою, \\n[2].\n\\ca Розсічімо ж шлях до нової ери.",
     "status": "approved",
     "comment": ""
   },
@@ -30278,7 +30279,7 @@
     "comment": ""
   },
   "\\ca Let us begin.\n\\ca \\n[2], prepare the Star's Key...\n\\ca Morgentiana, ready the Dragon-Sealing Sword...": {
-    "translation": "\\ca Час розпочати.\n\\ca \\n[2], тримай напоготові Ключ Зорі...\n\\ca Морґентіано, готуй Меч Запечатування Драконів...",
+    "translation": "\\ca Час розпочати.\n\\ca \\n[2], тримай напоготові Ключ Зорі...\n\\ca Морґентіано, готуй Драконоборчий Меч...",
     "status": "approved",
     "comment": ""
   },
@@ -30288,7 +30289,7 @@
     "comment": ""
   },
   "\\ca Wh-What is...? I can feel tremendous power\n\\ca coming from the Dragon-Sealing Sword...!": {
-    "translation": "\\ca Щ-що відбувається?.. Від Меча Запечатування Драконів\n\\ca б'є неймовірна, несамовита сила!..",
+    "translation": "\\ca Щ-що відбувається?.. Від Драконоборчого Меча\n\\ca б'є неймовірна, несамовита сила!..",
     "status": "approved",
     "comment": ""
   },
@@ -30398,7 +30399,7 @@
     "comment": ""
   },
   "\\ca I shall assist you with the Dragon-Sealing Sword!\n\\ca Let us seize a new future together!": {
-    "translation": "\\ca Я допоможу тобі Мечем Запечатування Драконів!\n\\ca Виборемо нове майбутнє разом!",
+    "translation": "\\ca Я допоможу тобі Драконоборчим Мечем!\n\\ca Виборемо нове майбутнє разом!",
     "status": "approved",
     "comment": ""
   },
@@ -30473,7 +30474,7 @@
     "comment": ""
   },
   "\\ca I just wanted to keep on having fun together\n\\ca with \\n[2] and Morgy!": {
-    "translation": "\\ca Я просто хотіла й далі веселитися разом\n\\ca з \\n[2] та Моргі!",
+    "translation": "\\ca Я просто хотіла й далі веселитися разом\n\\ca з \\n[2] та Морґі!",
     "status": "approved",
     "comment": ""
   },
@@ -30493,7 +30494,7 @@
     "comment": ""
   },
   "\\ca Nice! I'm gonna stay in this world,\n\\ca so do my Star's Blessing too!": {
-    "translation": "\\ca Чудово! Я твердо вирішила жити в цьому світі,\n\\ca тож зніми моє Благословення Зірки також!",
+    "translation": "\\ca Чудово! Я твердо вирішила жити в цьому світі,\n\\ca тож зніми моє Благословення Зорі також!",
     "status": "approved",
     "comment": ""
   },
@@ -30503,7 +30504,7 @@
     "comment": ""
   },
   "\\ca ...Um...do you think you could...maybe...\n\\ca remove my Star's Blessing too...?": {
-    "translation": "\\ca ...Е-ем... як гадаєш, ти міг би... ну, можливо...\n\\ca зняти й моє Благословення Зірки також...?",
+    "translation": "\\ca ...Е-ем... як гадаєш, ти міг би... ну, можливо...\n\\ca зняти й моє Благословення Зорі також...?",
     "status": "approved",
     "comment": ""
   },
@@ -30543,7 +30544,7 @@
     "comment": ""
   },
   "\\ca Hey, take my Star's Blessing toooo.\n\\ca No rush, I'll just be...taking a nap...": {
-    "translation": "\\ca Гей, забирай моє Благословення Зірки те-е-еж.\n\\ca Не поспішай, я поки просто... трохи подрімаю...",
+    "translation": "\\ca Гей, забирай моє Благословення Зорі те-е-еж.\n\\ca Не поспішай, я поки просто... трохи подрімаю...",
     "status": "approved",
     "comment": ""
   },
@@ -30553,7 +30554,7 @@
     "comment": ""
   },
   "\\ca Your Star's Blessing severance show was incredible!\n\\ca You think I could do my own, too?!": {
-    "translation": "\\ca Твоє шоу зі зняття Благословення Зірки було неймовірним!\n\\ca Як гадаєш, я б теж так змогла зі своїм?!",
+    "translation": "\\ca Твоє шоу зі зняття Благословення Зорі було неймовірним!\n\\ca Як гадаєш, я б теж так змогла зі своїм?!",
     "status": "approved",
     "comment": ""
   },
@@ -30568,7 +30569,7 @@
     "comment": ""
   },
   "\\ca As the one who wielded the Dragon-Sealing Sword...\n\\ca I vow that this feat shall continue being told\n\\ca from generation to generation, forevermore.": {
-    "translation": "\\ca Як та, хто володіє Мечем Запечатування Драконів...\n\\ca Я клянуся, що про цей подвиг переказуватимуть\n\\ca з покоління в покоління, на віки вічні.",
+    "translation": "\\ca Як та, хто володіє Драконоборчим Мечем...\n\\ca Я клянуся, що про цей подвиг переказуватимуть\n\\ca з покоління в покоління, на віки вічні.",
     "status": "approved",
     "comment": ""
   },
@@ -30778,7 +30779,7 @@
     "comment": ""
   },
   "\"Time to defeat the Star's Blessing!\"": {
-    "translation": "«Час перемогти Благословення Зірки!»",
+    "translation": "«Час перемогти Благословення Зорі!»",
     "status": "approved",
     "comment": ""
   },
@@ -30818,7 +30819,7 @@
     "comment": ""
   },
   "\\ca The third-tier Dragon-Sealing Sword...\n\\ca It is truly heavy, yet what tremendous power...!": {
-    "translation": "\\ca Меч Запечатування Драконів третього рівня...\n\\ca Він справді важкий, але яка ж колосальна міць!..",
+    "translation": "\\ca Драконоборчий Меч третього рівня...\n\\ca Він справді важкий, але яка ж колосальна міць!..",
     "status": "approved",
     "comment": ""
   },
@@ -30838,7 +30839,7 @@
     "comment": ""
   },
   "\\ca \\c[2]The power stored in the Dragon-Sealing Sword (\\v[1398]) \n\\ca will determine Morgentiana's attack power!": {
-    "translation": "\\ca \\c[2]Сила, накопичена в Мечі Запечатування Драконів (\\v[1398]),\n\\ca визначить силу атаки Моргентіани!",
+    "translation": "\\ca \\c[2]Сила, накопичена в Драконоборчому Мечі (\\v[1398]),\n\\ca визначить силу атаки Морґентіани!",
     "status": "approved",
     "comment": ""
   },
@@ -30888,7 +30889,7 @@
     "comment": ""
   },
   "\\ca Th-This is...the Star's Blessing...?\n\\ca It's so...big...": {
-    "translation": "\\ca Ц-це... Благословення Зірки...?\n\\ca Воно таке... величезне...",
+    "translation": "\\ca Ц-це... Благословення Зорі...?\n\\ca Воно таке... величезне...",
     "status": "approved",
     "comment": ""
   },
@@ -30948,7 +30949,7 @@
     "comment": ""
   },
   "\\ca Hm, so this is the Star's Blessing...\n\\ca It is beyond even my ability to analyze...!": {
-    "translation": "\\ca Гм, отже, це і є Благословення Зірки...\n\\ca Воно перевершує навіть мої здібності до аналізу...!",
+    "translation": "\\ca Гм, отже, це і є Благословення Зорі...\n\\ca Воно перевершує навіть мої здібності до аналізу...!",
     "status": "approved",
     "comment": ""
   },
@@ -31048,7 +31049,7 @@
     "comment": ""
   },
   "\\ca ...You have since used the power of the Star's Key\n\\ca to traverse a multitude of worlds...": {
-    "translation": "\\ca ...Відтоді ти використовував силу Зоряного Ключа,\n\\ca щоб мандрувати безліччю світів...",
+    "translation": "\\ca ...Відтоді ти використовував силу Ключа Зорі,\n\\ca щоб мандрувати безліччю світів...",
     "status": "approved",
     "comment": ""
   },
@@ -31063,7 +31064,7 @@
     "comment": ""
   },
   "\\ca Now that you have knowledge\n\\ca of the many parallel worlds, you should be able\n\\ca to draw out the true power of the Star's Key.": {
-    "translation": "\\ca Тепер, коли тобі відомі знання\n\\ca про безліч паралельних світів, ти зумієш\n\\ca пробудити справжню силу Зоряного Ключа.",
+    "translation": "\\ca Тепер, коли тобі відомі знання\n\\ca про безліч паралельних світів, ти зумієш\n\\ca пробудити справжню силу Ключа Зорі.",
     "status": "approved",
     "comment": ""
   },
@@ -31088,7 +31089,7 @@
     "comment": ""
   },
   "\\ca Now that you hold the true power of the Star's Key,\n\\ca you may be able to cooperate with the wielder\n\\ca of the Dragon-Sealing Sword in a new world...": {
-    "translation": "\\ca Тепер, коли ти володієш справжньою силою Зоряного Ключа,\n\\ca ти зможеш об'єднатися з власником\n\\ca Меча, що запечатує драконів, у новому світі...",
+    "translation": "\\ca Тепер, коли ти володієш справжньою силою Ключа Зорі,\n\\ca ти зможеш об'єднатися з власником\n\\ca Драконоборчого Меча у новому світі...",
     "status": "approved",
     "comment": ""
   },
@@ -31448,7 +31449,7 @@
     "comment": ""
   },
   "\\ca Urgh, it truly is powerful...\n\\ca We have the Dragon-Sealing Sword, yet we are\n\\ca barely managing to fight on even footing...": {
-    "translation": "\\ca Кх-х, воно й справді неймовірно могутнє...\n\\ca У нас є Меч Запечатування Драконів, та ми\n\\ca ледве тримаємося на рівних...",
+    "translation": "\\ca Кх-х, воно й справді неймовірно могутнє...\n\\ca У нас є Драконоборчий Меч, та ми\n\\ca ледве тримаємося на рівних...",
     "status": "approved",
     "comment": ""
   },
@@ -31613,17 +31614,17 @@
     "comment": ""
   },
   "\\ca it seemed that at some point, the power that should\n\\ca have been stored in the Dragon-Sealing Sword\n\\ca had completely faded away...": {
-    "translation": "\\ca виявилося, що якоїсь миті сила, яка мала б\n\\ca накопичуватися в Мечі, що запечатує драконів,\n\\ca остаточно згасла...",
+    "translation": "\\ca виявилося, що якоїсь миті сила, яка мала б\n\\ca накопичуватися в Драконоборчому Мечі\n\\ca остаточно згасла...",
     "status": "approved",
     "comment": ""
   },
   "\\ca We searched high and low for ways to gather power\n\\ca within the Dragon-Sealing Sword,": {
-    "translation": "\\ca Ми обшукали все довкола в пошуках способу\n\\ca знову наповнити силою Меч,",
+    "translation": "\\ca Ми обшукали все довкола в пошуках способу\n\\ca знову наповнити силою Драконоборчий Меч,",
     "status": "approved",
     "comment": ""
   },
   "\\ca but neither Calamity Dragons nor Small Calamities\n\\ca remained anywhere to be found in this world.": {
-    "translation": "\\ca проте в цьому світі більше не лишилося\n\\ca ані Драконів Катастрофи, ані Малих Лих.",
+    "translation": "\\ca проте в цьому світі більше не лишилося\n\\ca ані Драконів Лиха, ані Малих Лих.",
     "status": "approved",
     "comment": ""
   },
@@ -31653,7 +31654,7 @@
     "comment": ""
   },
   "\\c[1]Go to the Dragon Village \n\n \\c[0]Spend the week going to the Dragon Village \n \\c[0]to learn about the Dragon-Sealing Sword": {
-    "translation": "\\c[1]Вирушайте до Села Драконів\n\n\\c[0]Присвятіть тиждень подорожі до Села Драконів,\n\\c[0]щоб дізнатися про Меч, що запечатує драконів.",
+    "translation": "\\c[1]Вирушайте до Села Драконів\n\n\\c[0]Присвятіть тиждень подорожі до Села Драконів,\n\\c[0]щоб дізнатися про Драконоборчий Меч.",
     "status": "approved",
     "comment": ""
   },
@@ -31728,7 +31729,7 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]\\v[1527]\\c[0] power!": {
-    "translation": "\\ca Сила Меча запечатування драконів зросла на \\c[2]\\v[1527]\\c[0] !",
+    "translation": "\\ca Сила Драконоборчого Меча зросла на \\c[2]\\v[1527]\\c[0] !",
     "status": "approved",
     "comment": ""
   },
@@ -31928,7 +31929,7 @@
     "comment": ""
   },
   "\\ca it is also important that we store power in\n\\ca the Dragon-Sealing Sword and visit the summit\n\\ca of Dragon Mountain.": {
-    "translation": "\\ca так само важливо наповнити силою\n\\ca Меч, що запечатує драконів, та дістатися вершини\n\\ca Драконячої гори.",
+    "translation": "\\ca так само важливо наповнити силою\n\\ca Драконоборчий Меч та дістатися вершини\n\\ca Драконячої гори.",
     "status": "approved",
     "comment": ""
   },
@@ -32263,7 +32264,7 @@
     "comment": ""
   },
   "Calamity Dragons": {
-    "translation": "Дракони лиха",
+    "translation": "Дракони Лиха",
     "status": "approved",
     "comment": ""
   },
@@ -32383,7 +32384,7 @@
     "comment": ""
   },
   "\\c[6] \\v[1404] \n\\ca\\c[1] A Dog Folk woman who works in the Woofderful Trading Company's Buyback Division.\n\\ca\\c[1] Maltee's senior, she is friendly and approachable, \n\\ca\\c[1] with a casual, easygoing manner of speech.\n\\ca\\c[1] It's hard to tell because she's always hunched over under her huge backpack,\n\\ca\\c[1] but she's actually quite tall.": {
-    "translation": "\\c[6] \\v[1404]\n\\ca\\c[1] Представниця собачого народу, яка працює у відділі викупу торговельної компанії «Woofderful».\n\\ca\\c[1] Вона — старша колега Мальті; привітна й відкрита до спілкування,\n\\ca\\c[1] а її манера говорити — невимушена й проста.\n\\ca\\c[1] Це важко помітити, бо вона завжди згорблена під тягарем свого величезного рюкзака,\n\\ca\\c[1] але насправді вона досить висока.",
+    "translation": "\\c[6] \\v[1404]\n\\ca\\c[1] Представниця собачого народу, яка працює у відділі викупу торговельної компанії «Woofderful».\n\\ca\\c[1] Вона — старша колега Мальті, привітна й відкрита до спілкування,\n\\ca\\c[1] а її манера говорити — невимушена й проста.\n\\ca\\c[1] Це важко помітити, бо вона завжди згорблена під тягарем свого величезного рюкзака,\n\\ca\\c[1] але насправді вона досить висока.",
     "status": "approved",
     "comment": ""
   },
@@ -32393,7 +32394,7 @@
     "comment": ""
   },
   "\\c[6] \\i[387]Morgentiana Affection Event I \n\\ca\\c[1] Occurs on event-free weekends when the following conditions are met: \n\\ca\\c[1] “Affection\\c[8]♥\\c[1]3 or higher” \n\\ca\\c[1] “\\i[224]\\c[20]HP\\c[1] 20000 or higher and all other stats 2000 or higher”": {
-    "translation": "\\c[6] \\i[387]Подія прихильності Моргентіани I\n\\ca\\c[1] Відбувається у вихідні без інших подій за дотримання таких умов:\n\\ca\\c[1] «Прихильність\\c[8]♥\\c[1] 3 або вище»\n\\ca\\c[1] «\\i[224]\\c[20]HP\\c[1] 20 000 або вище, а всі інші характеристики — 2000 або вище»",
+    "translation": "\\c[6] \\i[387]Подія прихильності Морґентіани I\n\\ca\\c[1] Відбувається у вихідні без інших подій за дотримання таких умов:\n\\ca\\c[1] «Прихильність\\c[8]♥\\c[1] 3 або вище»\n\\ca\\c[1] «\\i[224]\\c[20]HP\\c[1] 20 000 або вище, а всі інші характеристики — 2000 або вище»",
     "status": "approved",
     "comment": ""
   },
@@ -32408,7 +32409,7 @@
     "comment": ""
   },
   "\\c[6] \\i[387]Morgentiana Affection Event II \n\\ca\\c[1] Occurs on event-free weekends when the following conditions are met: \n\\ca\\c[1] “Affection\\c[8]♥\\c[1]4 or higher” \n\\ca\\c[1] “\\i[224]\\c[20]HP\\c[1] 30000 or higher and all other stats 3000 or higher” \n\\ca\\c[1] “At least 2 weeks have passed since the previous event”": {
-    "translation": "\\c[6] \\i[387]Подія прихильності Моргентіани II\n\\ca\\c[1] Відбувається у вихідні, вільні від інших подій, за дотримання таких умов:\n\\ca\\c[1] «Прихильність\\c[8]♥\\c[1]4 або вище»\n\\ca\\c[1] «\\i[224]\\c[20]HP\\c[1] 30 000 або вище, а всі інші характеристики — 3000 або вище»\n\\ca\\c[1] «Минуло щонайменше 2 тижні з моменту попередньої події»",
+    "translation": "\\c[6] \\i[387]Подія прихильності Морґентіани II\n\\ca\\c[1] Відбувається у вихідні, вільні від інших подій, за дотримання таких умов:\n\\ca\\c[1] «Прихильність\\c[8]♥\\c[1]4 або вище»\n\\ca\\c[1] «\\i[224]\\c[20]HP\\c[1] 30 000 або вище, а всі інші характеристики — 3000 або вище»\n\\ca\\c[1] «Минуло щонайменше 2 тижні з моменту попередньої події»",
     "status": "approved",
     "comment": ""
   },
@@ -32418,7 +32419,7 @@
     "comment": ""
   },
   "\\c[6] \\i[387]Morgentiana Affection Event III \n\\ca\\c[1] Occurs on event-free weekends when the following conditions are met: \n\\ca\\c[1] “Affection\\c[8]♥\\c[1]5 or higher” \n\\ca\\c[1] “\\i[224]\\c[20]HP\\c[1] 40000 or higher and all other stats 4000 or higher” \n\\ca\\c[1] “At least 2 weeks have passed since the previous event”": {
-    "translation": "\\c[6] \\i[387]Подія прихильності Моргентіани III\n\\ca\\c[1] Відбувається у вихідні, вільні від інших подій, за дотримання таких умов:\n\\ca\\c[1] «Прихильність\\c[8]♥\\c[1] 5 або вище»\n\\ca\\c[1] «\\i[224]\\c[20]HP\\c[1] 40 000 або вище, а всі інші характеристики — 4000 або вище»\n\\ca\\c[1] «Минуло щонайменше 2 тижні з моменту попередньої події»",
+    "translation": "\\c[6] \\i[387]Подія прихильності Морґентіани III\n\\ca\\c[1] Відбувається у вихідні, вільні від інших подій, за дотримання таких умов:\n\\ca\\c[1] «Прихильність\\c[8]♥\\c[1] 5 або вище»\n\\ca\\c[1] «\\i[224]\\c[20]HP\\c[1] 40 000 або вище, а всі інші характеристики — 4000 або вище»\n\\ca\\c[1] «Минуло щонайменше 2 тижні з моменту попередньої події»",
     "status": "approved",
     "comment": ""
   },
@@ -32613,12 +32614,12 @@
     "comment": ""
   },
   "Small Calamity": {
-    "translation": "Маленьке лихо",
+    "translation": "Мале Лихо",
     "status": "approved",
     "comment": ""
   },
   "\\c[6] Small Calamity \n\\ca\\c[1] By defeating Small Calamity, you will of course receive gratitude \n\\ca\\c[1] from the villagers and also gain additional \"ingredients.\" \n\\ca\\c[1] The more WILD her personality, the greater the benefits will be.": {
-    "translation": "\\c[6] Невелике лихо\n\\ca\\c[1] Перемігши Small Calamity, ви, звичайно, отримаєте подяку\n\\ca\\c[1] від жителів села, а також отримати додаткові «інгредієнти».\n\\ca\\c[1] Чим більш «Дика» (WILD) її особистість, тим більшою буде користь.",
+    "translation": "\\c[6] Мале Лихо\n\\ca\\c[1] Здолавши Мале Лихо, ви, звісно ж, отримаєте вдячність\n\\ca\\c[1] від селян, а також здобудете додаткові «інгредієнти».\n\\ca\\c[1] Чим більш «Дикою» (WILD) буде особистість, тим більшою буде вигода.",
     "status": "approved",
     "comment": ""
   },
@@ -32638,7 +32639,7 @@
     "comment": ""
   },
   "\\c[6] Divine Dragon Personality: WILD I \n\\ca\\c[1] When the Divine Dragon has a WILD personality, \n\\ca\\c[1] she will eat more in various situations, \n\\ca\\c[1] gaining even more stat increases. \n\\ca\\c[1] However, be careful if she becomes too WILD...": {
-    "translation": "\\c[6] Особистість Божественного Дракона: «Дикий» (WILD) I\n\\ca\\c[1] Коли Божественний Дракон має «Дикий» (WILD) характер,\n\\ca\\c[1] він їстиме більше в різних ситуаціях,\n\\ca\\c[1] отримуючи ще більше збільшення характеристик.\n\\ca\\c[1] Однак, будьте обережні, якщо вона стане надто «Дикою» (WILD)...",
+    "translation": "\\c[6] Особистість Божественного Дракона: «Дикий» (WILD) I\n\\ca\\c[1] Коли Божественний Дракон має «Дику» (WILD) особистість,\n\\ca\\c[1] він їстиме більше в різних ситуаціях,\n\\ca\\c[1] отримуючи ще більше збільшення характеристик.\n\\ca\\c[1] Однак, будьте обережні, якщо вона стане надто «Дикою» (WILD)...",
     "status": "approved",
     "comment": ""
   },
@@ -32648,7 +32649,7 @@
     "comment": ""
   },
   "\\c[6] Divine Dragon Personality: WILD II \n\\ca\\c[1] If the personality leans toward WILD, orders may sometimes be ignored in battle.  \n\\ca\\c[1] In such cases, a random skill will be triggered instead.  \n\\ca\\c[1] There may also be a temporary increase in the chance of critical hits…": {
-    "translation": "\\c[6] Характер Божественного дракона: «Дикий» (WILD) II\n\\ca\\c[1] Якщо характер схиляється до «Дикого» (WILD), накази в бою можуть іноді ігноруватися.\n\\ca\\c[1] У таких випадках натомість спрацьовує випадкова навичка.\n\\ca\\c[1] Також може тимчасово зрости ймовірність критичних ударів…",
+    "translation": "\\c[6] Особистість Божественного дракона: «Дикий» (WILD) II\n\\ca\\c[1] Якщо особистість схиляється до «Дикої» (WILD), накази в бою можуть іноді ігноруватися.\n\\ca\\c[1] У таких випадках натомість спрацьовує випадкова навичка.\n\\ca\\c[1] Також може тимчасово зрости ймовірність критичних ударів…",
     "status": "approved",
     "comment": ""
   },
@@ -32658,7 +32659,7 @@
     "comment": ""
   },
   "\\c[6] Divine Dragon Personality: RULE I \n\\ca\\c[1] When the Divine Dragon has a RULE personality, \n\\ca\\c[1] she may hesitate to consume her kills in certain situations, \n\\ca\\c[1] reducing stat gain opportunities. \n\\ca\\c[1] However, she may have more chances to learn new skills.": {
-    "translation": "\\c[6] Характер Божественного дракона: «Порядний» (RULE) I\n\\ca\\c[1] Коли Божественний дракон має характер «Порядний» (RULE),\n\\ca\\c[1] вона може вагатися, чи варто поглинати здобич у певних ситуаціях,\n\\ca\\c[1] що зменшує можливості для підвищення характеристик.\n\\ca\\c[1] Однак у неї може бути більше шансів опанувати нові навички.",
+    "translation": "\\c[6] Особистість Божественного дракона: «Порядний» (RULE) I\n\\ca\\c[1] Коли Божественний дракон має «Порядну» (RULE) особистість,\n\\ca\\c[1] вона може вагатися, чи варто поглинати здобич у певних ситуаціях,\n\\ca\\c[1] що зменшує можливості для підвищення характеристик.\n\\ca\\c[1] Однак у неї може бути більше шансів опанувати нові навички.",
     "status": "approved",
     "comment": ""
   },
@@ -32668,7 +32669,7 @@
     "comment": ""
   },
   "\\c[6] Divine Dragon Personality: RULE II \n\\ca\\c[1] If the personality leans toward RULE, \n\\ca\\c[1] beneficial effects on yourself will last longer. \n\\ca\\c[1] At the same time, harmful effects on yourself will be shortened.  \n\\ca\\c[1] This favors a clever style of fighting that does not rely purely on strength…": {
-    "translation": "\\c[6] Характер Божественного дракона: «Порядний» (RULE) II\n\\ca\\c[1] Якщо характер схиляється до «Порядний» (RULE),\n\\ca\\c[1] корисні ефекти, що діють на вас, триватимуть довше.\n\\ca\\c[1] Водночас шкідливі ефекти, що діють на вас, будуть короткотривалими.\n\\ca\\c[1] Це сприяє хитромудрому стилю бою, що не покладається виключно на силу…",
+    "translation": "\\c[6] Особистість Божественного дракона: «Порядний» (RULE) II\n\\ca\\c[1] Якщо особистість схиляється до «Порядної» (RULE),\n\\ca\\c[1] корисні ефекти, що діють на вас, триватимуть довше.\n\\ca\\c[1] Водночас шкідливі ефекти, що діють на вас, будуть короткотривалими.\n\\ca\\c[1] Це сприяє хитромудрому стилю бою, що не покладається виключно на силу…",
     "status": "approved",
     "comment": ""
   },
@@ -32893,12 +32894,12 @@
     "comment": ""
   },
   "Buff:\\i[144]Star's Blessing": {
-    "translation": "Баф:\\i[144]Благословення зірки",
+    "translation": "Баф:\\i[144]Благословення Зорі",
     "status": "approved",
     "comment": ""
   },
   "\\c[6] Buff:\\i[144]Star's Blessing \n\\ca\\c[1] Those who possess the \\i[144]\\c[20]Star's Blessing\\c[1] \n\\ca\\c[1] are less susceptible to debuffs and Breath attacks. \n\\ca\\c[1] This blessing cannot be nullified.": {
-    "translation": "\\c[6] Баф:\\i[144]Благословення зірки\n\\ca\\c[1] Ті, хто має \\i[144]\\c[20]Благословення зірки\\c[1],\n\\ca\\c[1] менш вразливі до негативних ефектів та атак подихом.\n\\ca\\c[1] Це благословення неможливо скасувати.",
+    "translation": "\\c[6] Баф:\\i[144]Благословення Зорі\n\\ca\\c[1] Ті, хто має \\i[144]\\c[20]Благословення Зорі\\c[1],\n\\ca\\c[1] менш вразливі до негативних ефектів та атак подихом.\n\\ca\\c[1] Це благословення неможливо скасувати.",
     "status": "approved",
     "comment": ""
   },
@@ -32998,7 +32999,7 @@
     "comment": ""
   },
   "\\c[6] Morgentiana's Research \n\\ca\\c[1] Morgentiana regularly investigates upcoming bosses \n\\ca\\c[1] and shares their tendencies. \n\\ca\\c[1] You can review her research anytime from the calendar screen.": {
-    "translation": "\\c[6] Дослідження Моргентіани\n\\ca\\c[1] Моргентіана регулярно вивчає майбутніх босів\n\\ca\\c[1] і розповідає про особливості їхньої поведінки.\n\\ca\\c[1] Ви можете переглянути результати її досліджень у будь-який момент на екрані календаря.",
+    "translation": "\\c[6] Дослідження Морґентіани\n\\ca\\c[1] Моргентіана регулярно вивчає майбутніх босів\n\\ca\\c[1] і розповідає про особливості їхньої поведінки.\n\\ca\\c[1] Ви можете переглянути результати її досліджень у будь-який момент на екрані календаря.",
     "status": "approved",
     "comment": ""
   },
@@ -33008,7 +33009,7 @@
     "comment": ""
   },
   "\\c[6] Change in Aura I \n\\ca\\c[1] The Divine Dragon’s aura changes about six months after training begins. \n\\ca\\c[1] This change does not affect personality or stats.": {
-    "translation": "\\c[6] Зміна Аури I\n\\ca\\c[1] Аура Божественного дракона змінюється приблизно через шість місяців після початку тренувань.\n\\ca\\c[1] Ця зміна не впливає на характер чи характеристики.",
+    "translation": "\\c[6] Зміна Аури I\n\\ca\\c[1] Аура Божественного дракона змінюється приблизно через шість місяців після початку тренувань.\n\\ca\\c[1] Ця зміна не впливає на особистість чи характеристики.",
     "status": "approved",
     "comment": ""
   },
@@ -33053,7 +33054,7 @@
     "comment": ""
   },
   "\\c[6]Setting Battle Skills II \n\\ca \\c[1]If the Divine Dragon’s personality remains heavily aligned with RULE for a while, \n\\ca \\c[1]up to 5 battle skills can be equipped.": {
-    "translation": "\\c[6]Налаштування бойових навичок II\n\\ca \\c[1]Якщо характер Божественного Дракона залишається переважно схильним до «Порядного» (RULE),\n\\ca \\c[1]можна буде екіпірувати до 5 бойових навичок.",
+    "translation": "\\c[6]Налаштування бойових навичок II\n\\ca \\c[1]Якщо особистість Божественного Дракона залишається переважно схильною до «Порядної» (RULE),\n\\ca \\c[1]можна буде екіпірувати до 5 бойових навичок.",
     "status": "approved",
     "comment": ""
   },
@@ -33438,7 +33439,7 @@
     "comment": ""
   },
   "\\ca\\c[0]????\n\\ca\\c[1] - Only occurs upon clearing \"DRAGON'S DISCIPLINE\" \n\\ca\\c[1] - See all affection events for Morgentiana \n\\ca\\c[1] - Learn 9 or more \\i[82]Tail skills \n\\ca\\c[1] - No people or villages eaten": {
-    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Доступно лише після завершення «DRAGON'S DISCIPLINE»\n\\ca\\c[1] - Переглянути всі події прихильності Моргентіани\n\\ca\\c[1] - Вивчити 9 або більше навичок \\i[82]«Хвіст» \n\\ca\\c[1] - Жодних з'їдених людей чи сіл",
+    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Доступно лише після завершення «DRAGON'S DISCIPLINE»\n\\ca\\c[1] - Переглянути всі події прихильності Морґентіани\n\\ca\\c[1] - Вивчити 9 або більше навичок \\i[82]«Хвіст» \n\\ca\\c[1] - Жодних з'їдених людей чи сіл",
     "status": "approved",
     "comment": ""
   },
@@ -33448,7 +33449,7 @@
     "comment": ""
   },
   "\\ca\\c[0]A Dragon Folk warrior\n\\ca\\c[1] - Only occurs upon clearing \"DRAGON'S DISCIPLINE\" \n\\ca\\c[1] - See all affection events for Morgentiana \n\\ca\\c[1] - Learn 9 or more \\i[82]Tail skills \n\\ca\\c[1] - No people or villages eaten": {
-    "translation": "\\ca\\c[0]Воїтелька Драконячого Народу\n\\ca\\c[1] - Доступно лише після завершення «DRAGON'S DISCIPLINE»\n\\ca\\c[1] - Переглянути всі події прихильності Моргентіани\n\\ca\\c[1] - Вивчити 9 або більше навичок \\i[82]«Хвіст» \n\\ca\\c[1] - Жодних з'їдених людей чи сіл",
+    "translation": "\\ca\\c[0]Воїтелька Драконячого Народу\n\\ca\\c[1] - Доступно лише після завершення «DRAGON'S DISCIPLINE»\n\\ca\\c[1] - Переглянути всі події прихильності Морґентіани\n\\ca\\c[1] - Вивчити 9 або більше навичок \\i[82]«Хвіст» \n\\ca\\c[1] - Жодних з'їдених людей чи сіл",
     "status": "approved",
     "comment": ""
   },
@@ -33468,7 +33469,7 @@
     "comment": ""
   },
   "\\ca\\c[0]????\n\\ca\\c[1] - See all affection events for Arches \n\\ca\\c[1] - Learn 9 or more \\i[67]Claw skills \n\\ca\\c[1] - Did not eat Arches": {
-    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Перегляньте всі події прихильності для Arches \n\\ca\\c[1] - Вивчіть 9 або більше навичок \\i[67]«Кігті»\n\\ca\\c[1] - Не з’їсти Арчеса",
+    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Перегляньте всі події прихильності для Арчеса \n\\ca\\c[1] - Вивчіть 9 або більше навичок \\i[67]«Кігті»\n\\ca\\c[1] - Не з’їсти Арчеса",
     "status": "approved",
     "comment": ""
   },
@@ -33478,7 +33479,7 @@
     "comment": ""
   },
   "\\ca\\c[0]A hunter\n\\ca\\c[1] - See all affection events for Arches \n\\ca\\c[1] - Learn 9 or more \\i[67]Claw skills \n\\ca\\c[1] - Did not eat Arches": {
-    "translation": "\\ca\\c[0]Мисливиця\n\\ca\\c[1] - Перегляньте всі події прихильності для Arches\n\\ca\\c[1] - Вивчіть 9 або більше навичок \\i[67]«Кігті»\n\\ca\\c[1] - Не з’їсти Арчеса",
+    "translation": "\\ca\\c[0]Мисливиця\n\\ca\\c[1] - Перегляньте всі події прихильності для Арчеса\n\\ca\\c[1] - Вивчіть 9 або більше навичок \\i[67]«Кігті»\n\\ca\\c[1] - Не з’їсти Арчеса",
     "status": "approved",
     "comment": ""
   },
@@ -33543,7 +33544,7 @@
     "comment": ""
   },
   "\\ca\\c[0]????\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Cham \n\\ca\\c[1] - Defeat Cham \n\\ca\\c[1] - Did not eat Arches \n\\ca\\c[1] - Cham joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Розблокуйте всі фрагменти простору-часу для Чама\n\\ca\\c[1] - перемогти Чам\n\\ca\\c[1] - Не з’їсти Арчеса\n\\ca\\c[1] - Чам приєднується до бою у фінальній битві в DRAGON'S DISCIPLINE",
+    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Чам\n\\ca\\c[1] - Перемогти Чам\n\\ca\\c[1] - Не з’їсти Арчеса\n\\ca\\c[1] - Чам приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
@@ -33553,7 +33554,7 @@
     "comment": ""
   },
   "\\ca\\c[0]A model\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Cham \n\\ca\\c[1] - Defeat Cham \n\\ca\\c[1] - Did not eat Arches \n\\ca\\c[1] - Cham joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]Модель\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Чама\n\\ca\\c[1] - Перемогти Чам\n\\ca\\c[1] - Не з’їсти Арчеса\n\\ca\\c[1] - Чам приєднується до фінальної битви в «DRAGON'S DISCIPLINE»",
+    "translation": "\\ca\\c[0]Модель\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Чам\n\\ca\\c[1] - Перемогти Чам\n\\ca\\c[1] - Не з’їсти Арчеса\n\\ca\\c[1] - Чам приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
@@ -33573,7 +33574,7 @@
     "comment": ""
   },
   "\\ca\\c[0]????\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Melty\n\\ca\\c[1] - Defeat Melty \n\\ca\\c[1] - Sell at least 10000 G worth of items to Moppy \n\\ca\\c[1] - Melty joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Відкрити всі Фрагменти простору-часу для Мелті\n\\ca\\c[1] - Перемогти Мелті\n\\ca\\c[1] - Продати Моппі предметів на суму щонайменше 10 000 G\n\\ca\\c[1] - Мелті приєднується до фінальної битви в DRAGON'S DISCIPLINE",
+    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Мелті\n\\ca\\c[1] - Перемогти Мелті\n\\ca\\c[1] - Продати Моппі предметів на суму щонайменше 10 000 G\n\\ca\\c[1] - Мелті приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
@@ -33583,12 +33584,12 @@
     "comment": ""
   },
   "\\ca\\c[0]An artist\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Melty\n\\ca\\c[1] - Defeat Melty \n\\ca\\c[1] - Sell at least 10000 G worth of items to Moppy \n\\ca\\c[1] - Melty joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]Художниця\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Мелті\n\\ca\\c[1] - Перемогти Мелті\n\\ca\\c[1] - Продати Моппі предметів на суму щонайменше 10 000 G\n\\ca\\c[1] - Мелті приєднується до фінальної битви в DRAGON'S DISCIPLINE",
+    "translation": "\\ca\\c[0]Художниця\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Мелті\n\\ca\\c[1] - Перемогти Мелті\n\\ca\\c[1] - Продати Моппі предметів на суму щонайменше 10 000 G\n\\ca\\c[1] - Мелті приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
   "\\ca\\c[0]????\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Noir\n\\ca\\c[1] - Defeat Noir \n\\ca\\c[1] - Did not eat Quin \n\\ca\\c[1] - Noir joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Нуар\n\\ca\\c[1] - Перемогти Нуар\n\\ca\\c[1] - Не з'їсти Квіна\n\\ca\\c[1] - Нуар приєднується до фінальної битви в «DRAGON'S DISCIPLINE»",
+    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Нуар\n\\ca\\c[1] - Перемогти Нуар\n\\ca\\c[1] - Не з'їсти Квіна\n\\ca\\c[1] - Нуар приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
@@ -33598,12 +33599,12 @@
     "comment": ""
   },
   "\\ca\\c[0]A fortune teller\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Noir\n\\ca\\c[1] - Defeat Noir \n\\ca\\c[1] - Did not eat Quin \n\\ca\\c[1] - Noir joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]Ворожка\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Нуара\n\\ca\\c[1] - Перемогти Нуар\n\\ca\\c[1] - Не з'їсти Квіна\n\\ca\\c[1] - Нуар приєднується до фінальної битви в «DRAGON'S DISCIPLINE»",
+    "translation": "\\ca\\c[0]Ворожка\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Нуара\n\\ca\\c[1] - Перемогти Нуар\n\\ca\\c[1] - Не з'їсти Квіна\n\\ca\\c[1] - Нуар приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
   "\\ca\\c[0]????\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Labryn \n\\ca\\c[1] - Defeat Labryn \n\\ca\\c[1] - Did not eat Martha \n\\ca\\c[1] - Labryn joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Лабрин\n\\ca\\c[1] - Перемогти Лабрин\n\\ca\\c[1] - Не з'їсти Марту\n\\ca\\c[1] - Лабрін приєднується до фінальної битви в DRAGON'S DISCIPLINE",
+    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Лабрин\n\\ca\\c[1] - Перемогти Лабрин\n\\ca\\c[1] - Не з'їсти Марту\n\\ca\\c[1] - Лабрін приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
@@ -33613,12 +33614,12 @@
     "comment": ""
   },
   "\\ca\\c[0]A maid\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Labryn \n\\ca\\c[1] - Defeat Labryn \n\\ca\\c[1] - Did not eat Martha \n\\ca\\c[1] - Labryn joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]Покоївка\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Лабрин\n\\ca\\c[1] - Перемогти Лабрин\n\\ca\\c[1] - Не з'їсти Марту\n\\ca\\c[1] - Лабрін приєднується до фінальної битви в DRAGON'S DISCIPLINE",
+    "translation": "\\ca\\c[0]Покоївка\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Лабрин\n\\ca\\c[1] - Перемогти Лабрин\n\\ca\\c[1] - Не з'їсти Марту\n\\ca\\c[1] - Лабрін приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
   "\\ca\\c[0]????\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Fracta \n\\ca\\c[1] - Defeat Fracta \n\\ca\\c[1] - Cleared debt-free \n\\ca\\c[1] - Fracta joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Фракти\n\\ca\\c[1] - Перемогти Фракту\n\\ca\\c[1] - Завершити без боргів\n\\ca\\c[1] - Фракта приєднується до фінальної битви в DRAGON'S DISCIPLINE",
+    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Фракти\n\\ca\\c[1] - Перемогти Фракту\n\\ca\\c[1] - Завершити гру без боргів\n\\ca\\c[1] - Фракта приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
@@ -33628,7 +33629,7 @@
     "comment": ""
   },
   "\\ca\\c[0]An university student\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Fracta \n\\ca\\c[1] - Defeat Fracta \n\\ca\\c[1] - Cleared debt-free \n\\ca\\c[1] - Fracta joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]Студентка університету\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Фракти\n\\ca\\c[1] - Перемогти Фракту\n\\ca\\c[1] - Завершити гру без боргів\n\\ca\\c[1] - Фракта приєднується до фінальної битви в DRAGON'S DISCIPLINE",
+    "translation": "\\ca\\c[0]Студентка університету\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Фракти\n\\ca\\c[1] - Перемогти Фракту\n\\ca\\c[1] - Завершити гру без боргів\n\\ca\\c[1] - Фракта приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
@@ -33643,12 +33644,12 @@
     "comment": ""
   },
   "\\ca\\c[0]A pillow craftsman\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Moon \n\\ca\\c[1] - Defeat Moon \n\\ca\\c[1] - Did not eat Toly \n\\ca\\c[1] - Moon joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]Майстриня подушок\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Мун\n\\ca\\c[1] - Перемогти Мун\n\\ca\\c[1] - Не з'їсти Толі\n\\ca\\c[1] - Мун приєднується до фінальної битви в «DRAGON'S DISCIPLINE»",
+    "translation": "\\ca\\c[0]Майстриня подушок\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Мун\n\\ca\\c[1] - Перемогти Мун\n\\ca\\c[1] - Не з'їсти Толі\n\\ca\\c[1] - Мун приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
   "\\ca\\c[0]????\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Gemina \n\\ca\\c[1] - Defeat Gemina \n\\ca\\c[1] - Did not eat Ulupica \n\\ca\\c[1] - Gemina joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Джеміни\n\\ca\\c[1] - Перемогти Джеміну\n\\ca\\c[1] - Не з’їсти Улупіку\n\\ca\\c[1] - Джеміна приєднується до фінальної битви в DRAGON'S DISCIPLINE",
+    "translation": "\\ca\\c[0]????\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Джеміни\n\\ca\\c[1] - Перемогти Джеміну\n\\ca\\c[1] - Не з’їсти Улупіку\n\\ca\\c[1] - Джеміна приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
@@ -33658,7 +33659,7 @@
     "comment": ""
   },
   "\\ca\\c[0]A circus troupe\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Gemina \n\\ca\\c[1] - Defeat Gemina \n\\ca\\c[1] - Did not eat Ulupica \n\\ca\\c[1] - Gemina joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]Циркачка\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Джеміни\n\\ca\\c[1] - Перемогти Джеміну\n\\ca\\c[1] - Не з’їсти Улупіку\n\\ca\\c[1] - Джеміна приєднується до фінальної битви в «DRAGON'S DISCIPLINE»",
+    "translation": "\\ca\\c[0]Циркачка\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Джеміни\n\\ca\\c[1] - Перемогти Джеміну\n\\ca\\c[1] - Не з’їсти Улупіку\n\\ca\\c[1] - Джеміна приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
@@ -33673,7 +33674,7 @@
     "comment": ""
   },
   "\\ca\\c[0]A botanical garden worker\n\\ca\\c[1] - Unlock all Fragments of Space-Time for Dorothy \n\\ca\\c[1] - Defeat Dorothy \n\\ca\\c[1] - Buy at least 50000 G worth of items from Maltee \n\\ca\\c[1] - Dorothy joins the fight in the final battle in DRAGON'S DISCIPLINE": {
-    "translation": "\\ca\\c[0]Працівниця ботанічного саду\n\\ca\\c[1] - Відкрити всі фрагменти простору-часу для Дороті\n\\ca\\c[1] - Перемогти Дороті\n\\ca\\c[1] - Придбати в Мальті товари на суму щонайменше 50 000 G\n\\ca\\c[1] - Дороті приєднується до фінальної битви в DRAGON'S DISCIPLINE",
+    "translation": "\\ca\\c[0]Працівниця ботанічного саду\n\\ca\\c[1] - Розблокувати всі фрагменти простору-часу для Дороті\n\\ca\\c[1] - Перемогти Дороті\n\\ca\\c[1] - Придбати в Мальті товари на суму щонайменше 50 000 G\n\\ca\\c[1] - Дороті приєднується до фінальної битви в DRAGON'S DISCIPLINE",
     "status": "approved",
     "comment": ""
   },
@@ -33818,7 +33819,7 @@
     "comment": ""
   },
   "\\ca ...Morgentiana said I should\n\\ca raise her to be healthy and strong\n\\ca like any other child.": {
-    "translation": "\\ca ...Моргентіана сказала, що я маю\n\\ca виростити її здоровою та сильною —\n\\ca як будь-яку іншу дитину.",
+    "translation": "\\ca ...Морґентіана сказала, що я маю\n\\ca виростити її здоровою та сильною —\n\\ca як будь-яку іншу дитину.",
     "status": "approved",
     "comment": ""
   },
@@ -34128,12 +34129,12 @@
     "comment": ""
   },
   "\\ca ...Morgy looked real sad when she realized\n\\ca those Calamity Dragon guys were evil Divine Dragons,\n\\ca didn't she?": {
-    "translation": "\\ca ...Моргі виглядала такою засмученою, коли збагнула,\n\\ca що оті Дракони Лиха — насправді злі Божественні Дракони,\n\\ca правда ж?",
+    "translation": "\\ca ...Морґі виглядала такою засмученою, коли збагнула,\n\\ca що оті Дракони Лиха — насправді злі Божественні Дракони,\n\\ca правда ж?",
     "status": "approved",
     "comment": ""
   },
   "\\ca Morgy's always talking about\n\\ca how I'm the great Divine Dragon and all.\n\\ca I think she must really love Divine Dragons...": {
-    "translation": "\\ca Моргі тільки й торочить про те,\n\\ca яка я велична Божественна Дракониця.\n\\ca Вона, мабуть, просто шаленіє від Божественних Драконів...",
+    "translation": "\\ca Морґі тільки й торочить про те,\n\\ca яка я велична Божественна Дракониця.\n\\ca Вона, мабуть, просто шаленіє від Божественних Драконів...",
     "status": "approved",
     "comment": ""
   },
@@ -34468,7 +34469,7 @@
     "comment": ""
   },
   "\\ca Morgy!": {
-    "translation": "\\ca Моргі!",
+    "translation": "\\ca Морґі!",
     "status": "approved",
     "comment": ""
   },
@@ -34533,7 +34534,7 @@
     "comment": ""
   },
   "\\fs[24]\"That's why me and Morgentiana are here. We'll make sure that doesn't happen.\"": {
-    "translation": "\\fs[24]«Ось чому ми з Моргентіаною тут. Ми зробимо все можливе, щоб цього не сталося.»",
+    "translation": "\\fs[24]«Ось чому ми з Морґентіаною тут. Ми зробимо все можливе, щоб цього не сталося.»",
     "status": "approved",
     "comment": ""
   },
@@ -35776,47 +35777,47 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]6000+\\v[1425]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Cham's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Чам: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Чам: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]6000+\\v[1425]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Thunder's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Грім: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Грім: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]6000+\\v[1425]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Melty's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Мелті: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Мелті: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]6000+\\v[1425]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Noir's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Нуар: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Нуар: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]6000+\\v[1425]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Labryn's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Лабрин: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Лабрин: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]6000+\\v[1425]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Fracta's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Фракти: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Фракти: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]6000+\\v[1425]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Moon's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Мун: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Мун: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]6000+\\v[1425]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Gemina's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Джеміни: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Джеміни: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]6000+\\v[1425]\\c[0] power!\n\\ca \\c[3]\\v[1424] of Dorothy's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Дороті: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]6000+\\v[1425]\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Дороті: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
@@ -36101,7 +36102,7 @@
     "comment": ""
   },
   "\\ca The Dragon-Sealing Sword gained \\c[2]6000+1200\\c[0] power!\n\\ca \\c[3]\\v[1424] of Dorothy's Fragments of Space-Time \n\\ca already unlocked! Gained an extra +\\v[1425] power!": {
-    "translation": "\\ca Меч Запечатування Дракона отримав \\c[2]6000+1200\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Дороті: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
+    "translation": "\\ca Драконоборчий Меч отримав \\c[2]6000+1200\\c[0] сили!\n\\ca \\c[3]Розблоковано уламків Дороті: \\v[1424]!\n\\ca Додаткова сила: +\\v[1425]!",
     "status": "approved",
     "comment": ""
   },
@@ -36111,7 +36112,7 @@
     "comment": ""
   },
   "\\ca You may now be the wielder\n\\ca of the Dragon-Sealing Sword, but you are still\n\\ca far too young to hear about such a thing, my little Tia.": {
-    "translation": "\\ca Можливо, ти й володієш\n\\ca Мечем, що запечатує дракона, та все ж\n\\ca ти ще надто юна, щоб чути про таке, моя маленька Тіа.",
+    "translation": "\\ca Можливо, ти й володієш\n\\ca Драконоборчим Мечем, та все ж\n\\ca ти ще надто юна, щоб чути про таке, моя маленька Тіа.",
     "status": "approved",
     "comment": ""
   },

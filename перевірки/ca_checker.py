@@ -3,7 +3,7 @@ import os
 
 
 def mark_ca_errors():
-    db_path = "translation_db.json"
+    db_path = "../translation_db.json"
 
     if not os.path.exists(db_path):
         print("Файл базы translation_db.json не найден.")

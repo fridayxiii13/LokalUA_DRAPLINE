@@ -4,7 +4,7 @@ import os
 
 
 def find_cjk_errors():
-    db_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "translation_db.json")
+    db_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../translation_db.json")
 
     with open(db_path, 'r', encoding='utf-8') as f:
         tm = json.load(f)
